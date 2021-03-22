@@ -76,7 +76,7 @@ A list of integer, representing the amount of lines necessary in order to get a 
 
 Will eventually disappear.
 
-## [`PoL`](/files/Pawns-of-Loki)
+## [`PoL.py`](/files/Pawns-of-Loki)
 ### [`WEAPON_CATEGORY`](/files/Pawns-of-Loki#WEAPON_CATEGORY)
 An object with a mask as key and a string as value. It represent the name of a weapon category.
 
