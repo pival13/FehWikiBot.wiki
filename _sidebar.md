@@ -11,9 +11,58 @@
 
 ### Modules
 
-- [Util.py](/Modules/Util)
+- Util
+  - [util.py](/Modules/Util)
+  - [mapUtil.py](/Modules/Map-util)
+  - [wikiUtil.py](/Modules/Wiki-util)
+  - [reward.py](/Modules/Reward)
+  - [scenario.py](/Modules/Scenario)
+- Maps
+  - [StoryParalogue.py](/Modules/Story-Paralogue)
+  - [HO.py](/Modules/Heroic-Ordeals) (Heroic Ordeal)
+  - [DerivedMap.py](/Modules/Derived-maps)
+    - [DerivedMapSettings.py](/Tools-modules#DerivedMapSettings.py)
+  - [HB.py](/Modules/Hero-Battle) (* Hero Battle)
+  - [RD.py](/Modules/Rival-Domains) (Rival Domains)
+  - [EventMap.py](/Modules/Event-maps)
+- Events
+  - [VG.py](/Modules/Voting-Gauntlet) (Voting Gauntlet)
+  - [TT.py](/Modules/Tempest-Trials) (Tempest Trials)
+  - TB.py (Tap Battle)
+  - GC.py (Grand Conquests)
+  - [FB.py](/Modules/Forging-Bonds) (Forging Bonds)
+  - RS.py (Rökkr Sieges)
+  - [LL.py](/Modules/Lost-Lore) (Lost Lore)
+  - [HoF.py](/Modules/Hall-of-Forms) (Hall of Forms)
+  - [MS.py](/Modules/Mjolnirs-Strike) (Mjölnir's Strike)
+    - [MSResult.py](/Modules/Mjölnir's-Strike#__main__)
+  - [FP.py](/Modules/Frontline-Phalanx) (Frontline Phalanx)
+  - [PoL.py](/Modules/Pawns-of-Loki) (Pawns of Loki)
+- Others
+  - [map.py](/Modules/Map)
+  - [Mission.py](/Modules/Mission)
+  - [redirect.py](/Modules/Redirect)
+  - [plistSplitter.py](/Tools-modules#plistSplitter.py)
 
 ### [Reverse-Engineer](/Reverse/home)
 
-
-- Modules
+- REUtil.py
+- Reverse.py
+- Events
+  - RevVG.py
+  - RevTT.py
+  - RevTB.py
+  - RevGC.py
+  - RevFB.py
+  - RevRS.py
+  - RevLL.py
+  - RevHoF.py
+  - RevMS.py
+  - RevFP.py
+  - RevPoL.py
+- Others
+  - RevData.py
+  - RevMap.py
+  - RevQuests.py
+  - RevSound.py
+  - RevUnit.py
