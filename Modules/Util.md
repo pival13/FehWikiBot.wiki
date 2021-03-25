@@ -43,6 +43,8 @@ Variables extracted from module `PersonalData`, which are also made accessible h
 
 **Return:** String
 
+----
+
 ### timeDiff(time, diff)
 
 | Parameter | Type    | Default |
@@ -52,11 +54,15 @@ Variables extracted from module `PersonalData`, which are also made accessible h
 
 **Return:** String
 
+----
+
 ### fehBotLogin()
 
 **Return:** [HTTP Session](https://requests.readthedocs.io/en/latest/api/#requests.Session)
 
 An HTTP Session logged to the FeH Wiki's API as a bot.
+
+----
 
 ### readFehData(path, isFull)
 
@@ -67,6 +73,8 @@ An HTTP Session logged to the FeH Wiki's API as a bot.
 
 **Return:** Object (Json)
 
+----
+
 ### fetchFehData(path, easySort)
 
 | Parameter | Type   | Default  |
@@ -75,6 +83,8 @@ An HTTP Session logged to the FeH Wiki's API as a bot.
 | easySort  | String | "id_tag" |
 
 **Return:** List (Object) *OR* Dict (*, Object)
+
+----
 
 ### getName(id, complete)
 
@@ -85,6 +95,8 @@ An HTTP Session logged to the FeH Wiki's API as a bot.
 
 **Return:** String
 
+----
+
 ### getBgm(mapId)
 
 | Parameter | Type    |
@@ -92,6 +104,8 @@ An HTTP Session logged to the FeH Wiki's API as a bot.
 | mapId     | String  |
 
 **Return:** List (String)
+
+----
 
 ### cargoQuery(tables, fields, where, join, group, order, limit)
 
@@ -107,6 +121,8 @@ An HTTP Session logged to the FeH Wiki's API as a bot.
 
 **Return:** List (Dict (String, String))
 
+----
+
 ### askFor(pattern, intro, ignoreCase)
 
 | Parameter  | Type    | Default |
@@ -116,6 +132,8 @@ An HTTP Session logged to the FeH Wiki's API as a bot.
 | ignoreCase | Boolean | False   |
 
 **Return:** String *OR* None
+
+----
 
 ### askAgreed(intro, askYes, askNo, defaultTrue, defaultFalse, useTrueDefault)
 
@@ -130,14 +148,19 @@ An HTTP Session logged to the FeH Wiki's API as a bot.
 
 **Return:** String *OR* *
 
+----
+
 ### getToken():
 
 **Return:** String
+
+----
 
 ### otherLanguages()
 
 **Return:** Dict (String, Dict (String, String))
 
+---
 
 ## \_\_main\_\_
 
