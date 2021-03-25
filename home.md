@@ -11,11 +11,10 @@ When you see something on format `{{name|...}}`, that mean a template entitled `
 When you see something on format `{{#invoke:name|...}}`, that mean a module entitled `name` is called. If you want to know more about it, you can see it at the page `Module:name` on the wiki.
 
 ## Topics
-- [Tools modules](/tools)
-- [Page creations/modifications modules](/page-creation)
-- [Mains](/mains)
-- [Constants](/constants)
-- [Globals](/globals)
-- [Functions](/functions)
+- [Tools modules](/Tools-modules)
+- [Page creations/modifications modules](/Page-creation)
+- [Mains](/Mains)
+- [Globals](/Global-variables)
+- [Functions](/Functions)
 
 ## Reverse Engineering
