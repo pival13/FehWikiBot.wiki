@@ -21,7 +21,7 @@
   - [StoryParalogue.py](/Modules/Story-Paralogue)
   - [HO.py](/Modules/Heroic-Ordeals) (Heroic Ordeal)
   - [DerivedMap.py](/Modules/Derived-maps)
-    - [DerivedMapSettings.py](/Tools-modules#DerivedMapSettings.py)
+    - [DerivedMapSettings.py](/Tools-modules#derivedmapsettingspy)
   - [HB.py](/Modules/Hero-Battle) (* Hero Battle)
   - [RD.py](/Modules/Rival-Domains) (Rival Domains)
   - [EventMap.py](/Modules/Event-maps)
@@ -35,14 +35,14 @@
   - [LL.py](/Modules/Lost-Lore) (Lost Lore)
   - [HoF.py](/Modules/Hall-of-Forms) (Hall of Forms)
   - [MS.py](/Modules/Mjolnirs-Strike) (Mjölnir's Strike)
-    - [MSResult.py](/Modules/Mjölnir's-Strike#__main__)
+    - [MSResult.py](/Modules/Mjolnirs-Strike#main)
   - [FP.py](/Modules/Frontline-Phalanx) (Frontline Phalanx)
   - [PoL.py](/Modules/Pawns-of-Loki) (Pawns of Loki)
 - Others
   - [map.py](/Modules/Map)
   - [Mission.py](/Modules/Mission)
   - [redirect.py](/Modules/Redirect)
-  - [plistSplitter.py](/Tools-modules#plistSplitter.py)
+  - [plistSplitter.py](/Tools-modules#plistsplitterpy)
 
 ### [Reverse-Engineer](/Reverse/home)
 
