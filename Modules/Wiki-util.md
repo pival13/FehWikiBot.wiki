@@ -1,0 +1,89 @@
+A module holding several useful functions which mainly perform API requests.
+
+[[_TOC_]]
+
+## Functions
+
+### waitSec(time)
+
+| Parameter | Type    |
+|-----------|---------|
+| time      | Integer |
+
+**Return:** —
+
+### getPages(nameLike)
+
+| Parameter | Type   |
+|-----------|--------|
+| nameLike  | String |
+
+**Return:** List (String)
+
+### getPagesWith(content)
+
+| Parameter | Type   |
+|-----------|--------|
+| content   | String |
+
+**Return:** List (String)
+
+### getPageContent(pages)
+
+| Parameter | Type          |
+|-----------|---------------|
+| pages     | List (String) |
+
+**Return:** Dict (String, String)
+
+### _exportPage(name, content, summary, minor, create, attempt)
+
+| Parameter | Type    | Default |
+|-----------|---------|---------|
+| name      | String  |         |
+| content   | String  |         |
+| summary   | String  | None    |
+| minor     | Boolean | False   |
+| create    | Boolean | False   |
+| attempst  | Integer | 0       |
+
+**Return:** [API's Edit response](https://www.mediawiki.org/wiki/API:Edit)
+
+### exportPage(name, content, summary, minor, create)
+
+| Parameter | Type    | Default |
+|-----------|---------|---------|
+| name      | String  |         |
+| content   | String  |         |
+| summary   | String  | None    |
+| minor     | Boolean | False   |
+| create    | Boolean | False   |
+
+**Return:** —
+
+### exportSeveralPages(group, summary, minor, create)
+
+| Parameter | Type                  | Default |
+|-----------|-----------------------|---------|
+| group     | Dict (String, String) |         |
+| summary   | String                | None    |
+| minor     | Boolean               | False   |
+| create    | Boolean               | False   |
+
+**Return:** —
+
+### deleteToRedirect(pageToDelete, redirectionTarget)
+
+| Parameter         | Type   |
+|-------------------|--------|
+| pageToDelete      | String |
+| redirectionTarget | String |
+
+**Return:** ([API's Delete response](https://www.mediawiki.org/wiki/API:Delete), [API's Edit response](https://www.mediawiki.org/wiki/API:Edit))
+
+
+## Internal globals
+
+| Name | Type   | Description |
+|------|------|---------------|
+| now  | [Datetime object](https://docs.python.org/3/library/datetime.html#datetime-objects) | |

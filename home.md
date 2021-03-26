@@ -4,7 +4,7 @@ If you want more information about the installation, read the [readme](https://g
 It will be assume you have all necessary dependencies on the next steps.
 
 ## Premise
-The while purpose of this repository is to read, create and edit pages, written in wikicode. A lot of templates and modules will be used as well. It is highly recommended that you read the [Contributor's Guide](https://feheroes.fandom.com/wiki/Fire_Emblem_Heroes_Wiki:Contributor%27s_Guide), the [wiki's tutorial](https://feheroes.fandom.com/wiki/Fire_Emblem_Heroes_Wiki:Tutorials) and the [wikicode's tutorial](https://www.mediawiki.org/wiki/Help:Formatting) before using it.
+The while purpose of this repository is to read, create and edit pages, written in wikitext. A lot of templates and modules will be used as well. It is highly recommended that you read the [Contributor's Guide](https://feheroes.fandom.com/wiki/Fire_Emblem_Heroes_Wiki:Contributor%27s_Guide), the [wiki's tutorial](https://feheroes.fandom.com/wiki/Fire_Emblem_Heroes_Wiki:Tutorials) and the [wikitext's tutorial](https://www.mediawiki.org/wiki/Help:Formatting) before using it.
 
 When you see something on format `{{name|...}}`, that mean a template entitled `name` is called. If you want to know more about it, you can see it at the page `Template:name` on the wiki.
 
