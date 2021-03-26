@@ -13,6 +13,8 @@
 
 **Return:** String
 
+----
+
 ### MissionsOf(update: str)
 
 | Parameter | Type   |
@@ -20,6 +22,8 @@
 | update    | String |
 
 **Return:** String
+
+----
 
 
 ## \_\_main\_\_
@@ -41,8 +45,9 @@ python3 Mission.py [start [end]]
 |-----------|------|
 | groups    | List ([Group quest object](/Reverse/Modules/RevQuest#)) |
 
-
 **Return:** String
+
+----
 
 ### parseSortValue(quests: dict)
 
@@ -51,6 +56,8 @@ python3 Mission.py [start [end]]
 | quests    | [Group quest object](/Reverse/Modules/RevQuest#) |
 
 **Return:** Integer
+
+----
 
 ### parseStage(quest: dict, startTime: str)
 
@@ -61,6 +68,8 @@ python3 Mission.py [start [end]]
 
 **Return:** String
 
+----
+
 ### parseQuests(questDiffs: dict, startTime: str)
 
 | Parameter  | Type   |
@@ -70,6 +79,8 @@ python3 Mission.py [start [end]]
 
 **Return:** List ([Wiki's quest object](https://feheroes.fandom.com/wiki/Module:Quest) as String)
 
+----
+
 ### parseQuestGroup(missions: list)
 
 | Parameter | Type |
@@ -77,3 +88,5 @@ python3 Mission.py [start [end]]
 | missions  | List ([Group quest object](/Reverse/Modules/RevQuest#)) |
 
 **Return:** List ([Wiki's group quest object](https://feheroes.fandom.com/wiki/Module:Quest))
+
+----

@@ -12,6 +12,8 @@ A module holding several useful functions which mainly perform API requests.
 
 **Return:** —
 
+----
+
 ### getPages(nameLike)
 
 | Parameter | Type   |
@@ -19,6 +21,8 @@ A module holding several useful functions which mainly perform API requests.
 | nameLike  | String |
 
 **Return:** List (String)
+
+----
 
 ### getPagesWith(content)
 
@@ -28,6 +32,8 @@ A module holding several useful functions which mainly perform API requests.
 
 **Return:** List (String)
 
+----
+
 ### getPageContent(pages)
 
 | Parameter | Type          |
@@ -35,6 +41,8 @@ A module holding several useful functions which mainly perform API requests.
 | pages     | List (String) |
 
 **Return:** Dict (String, String)
+
+----
 
 ### _exportPage(name, content, summary, minor, create, attempt)
 
@@ -49,6 +57,8 @@ A module holding several useful functions which mainly perform API requests.
 
 **Return:** [API's Edit response](https://www.mediawiki.org/wiki/API:Edit)
 
+----
+
 ### exportPage(name, content, summary, minor, create)
 
 | Parameter | Type    | Default |
@@ -61,6 +71,8 @@ A module holding several useful functions which mainly perform API requests.
 
 **Return:** —
 
+----
+
 ### exportSeveralPages(group, summary, minor, create)
 
 | Parameter | Type                  | Default |
@@ -72,6 +84,8 @@ A module holding several useful functions which mainly perform API requests.
 
 **Return:** —
 
+----
+
 ### deleteToRedirect(pageToDelete, redirectionTarget)
 
 | Parameter         | Type   |
@@ -80,6 +94,8 @@ A module holding several useful functions which mainly perform API requests.
 | redirectionTarget | String |
 
 **Return:** ([API's Delete response](https://www.mediawiki.org/wiki/API:Delete), [API's Edit response](https://www.mediawiki.org/wiki/API:Edit))
+
+----
 
 
 ## Internal globals

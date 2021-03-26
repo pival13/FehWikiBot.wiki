@@ -19,6 +19,8 @@ A module used to create element related to story.
 
 **Return:** String
 
+----
+
 ### StoryNavBar(mapId, prev, next)
 
 | Parameter | Type   | Default |
@@ -29,6 +31,8 @@ A module used to create element related to story.
 
 **Return:** String
 
+----
+
 ### Story(mapId)
 
 | Parameter | Type   |
@@ -36,6 +40,8 @@ A module used to create element related to story.
 | mapId     | String |
 
 **Return:** String
+
+----
 
 ## \_\_main\_\_
 
@@ -54,6 +60,8 @@ python3 scenario.py mapId
 
 **Return:** List (String)
 
+----
+
 ### parseStructure(obj, lang)
 
 | Parameter | Type   |
@@ -62,3 +70,5 @@ python3 scenario.py mapId
 | lang      | String |
 
 **Return:** List (String)
+
+----

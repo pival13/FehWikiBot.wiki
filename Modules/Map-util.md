@@ -22,6 +22,8 @@ A module holding several useful functions for generation of map and event pages.
 
 **Return:** String
 
+----
+
 ### MapInfobox(obj, restricted)
 
 | Parameter  | Type               | Default |
@@ -30,6 +32,8 @@ A module holding several useful functions for generation of map and event pages.
 | restricted | Boolean            | False   |
 
 **Return:** String
+
+----
 
 ### Availability(avail, notification, type)
 
@@ -41,6 +45,8 @@ A module holding several useful functions for generation of map and event pages.
 
 **Return:** String
 
+----
+
 ### MapAvailability(avail, notification, type)
 
 | Parameter    | Type   | Default |
@@ -51,6 +57,8 @@ A module holding several useful functions for generation of map and event pages.
 
 **Return:** String
 
+----
+
 ### UnitData(SRPGMap)
 
 | Parameter | Type |
@@ -58,6 +66,8 @@ A module holding several useful functions for generation of map and event pages.
 | SRPGMap   | [SRPGMap object](/Reverse/Modules/RevMap#) |
 
 **Return:** String
+
+----
 
 ### InOtherLanguage(ids, mapName, reorder)
 
@@ -68,6 +78,8 @@ A module holding several useful functions for generation of map and event pages.
 | reorder   | Boolean                | True    |
 
 **Return:** String
+
+----
 
 
 ## \_\_main\_\_
@@ -95,6 +107,8 @@ python3 mapUtil.py tag1 [tag2]
 
 **Return:** Boolean
 
+----
+
 ### containDebris(terrain)
 
 | Parameter | Type                  |
@@ -102,6 +116,8 @@ python3 mapUtil.py tag1 [tag2]
 | terrain   | List (List (Integer)) |
 
 **Return:** Boolean
+
+----
 
 ### mapTerrain(terrain, wallStyle, x, y, useDebris)
 
@@ -114,3 +130,5 @@ python3 mapUtil.py tag1 [tag2]
 | useDebris | Boolean               |
 
 **Return:** String
+
+----

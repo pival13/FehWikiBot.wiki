@@ -11,7 +11,7 @@ A module whose goal is to create redirect from page on the Wiki.
 
 ## Functions
 
-### redirect(name: str, redirect: str)
+### redirect(name, redirect)
 
 | Parameter | Type   |
 |-----------|--------|
@@ -20,13 +20,17 @@ A module whose goal is to create redirect from page on the Wiki.
 
 **Return:** —
 
-### main(start=None)
+----
+
+### main(start)
 
 | Parameter | Type   | Default |
 |-----------|--------|---------|
 | start     | String | None    |
 
 **Return:** —
+
+----
 
 
 ## \_\_main\_\_
@@ -37,7 +41,7 @@ python3 redirect.py [time]
 
 ## Internal functions
 
-### getWeaponName(sprite: str)
+### getWeaponName(sprite)
 
 | Parameter | Type   |
 |-----------|--------|
@@ -45,10 +49,14 @@ python3 redirect.py [time]
 
 **Return:** String
 
-### getAccessoryName(sprite: str)
+----
+
+### getAccessoryName(sprite)
 
 | Parameter | Type   |
 |-----------|--------|
 | sprite    | String |
 
 **Return:** String
+
+----
