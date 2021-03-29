@@ -19,6 +19,7 @@
   - [scenario.py](/Modules/Scenario)
 - Maps
   - [StoryParalogue.py](/Modules/Story-Paralogue)
+  - [TD.py](/Modules/Tactics-Drills) (Tactics Drills)
   - [HO.py](/Modules/Heroic-Ordeals) (Heroic Ordeal)
   - [DerivedMap.py](/Modules/Derived-maps)
     - [DerivedMapSettings.py](/Tools-modules#derivedmapsettingspy)
@@ -31,7 +32,7 @@
   - TB.py (Tap Battle)
   - GC.py (Grand Conquests)
   - [FB.py](/Modules/Forging-Bonds) (Forging Bonds)
-  - RS.py (Rökkr Sieges)
+  - RS.py (Røkkr Sieges)
   - [LL.py](/Modules/Lost-Lore) (Lost Lore)
   - [HoF.py](/Modules/Hall-of-Forms) (Hall of Forms)
   - [MS.py](/Modules/Mjolnirs-Strike) (Mjölnir's Strike)

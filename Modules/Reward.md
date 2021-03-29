@@ -15,7 +15,7 @@ A module whose only purpose is to parse a reward object.
 
 | Parameter | Type |
 |-----------|------|
-| rewards   | [Reward object](/Reverse/Modules/Util#)
+| rewards   | [Reward](/Reverse/Modules/Util#) object
 
 **Return:** String
 

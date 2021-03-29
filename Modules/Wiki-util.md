@@ -102,4 +102,4 @@ A module holding several useful functions which mainly perform API requests.
 
 | Name | Type   | Description |
 |------|------|---------------|
-| now  | [Datetime object](https://docs.python.org/3/library/datetime.html#datetime-objects) | |
+| now  | [Datetime](https://docs.python.org/3/library/datetime.html#datetime-objects) object | |

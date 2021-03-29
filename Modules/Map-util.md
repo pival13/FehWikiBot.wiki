@@ -6,7 +6,7 @@ A module holding several useful functions for generation of map and event pages.
 
 | Name    | Type          | Description |
 |---------|---------------|-------------|
-| WEAPONS | Dict (String, [Skill object](/Reverse/Modules/RevSkill#)) |  |
+| WEAPONS | Dict (String, [Skill](/Reverse/Modules/RevSkill#) object) |  |
 | REFINED | List (String) |  |
 
 ## Functions
@@ -15,10 +15,10 @@ A module holding several useful functions for generation of map and event pages.
 
 | Parameter | Type    | Default |
 |-----------|---------|---------|
-| field     | [SRPGMap.Field object](/Reverse/Modules/RevMap#) +<br>2 Lists (`{"x": Integer, "y": Integer}`) | |
+| field     | [SRPGMap.Field](/Reverse/Modules/RevMap#) object +<br>2 Lists (`{"x": Integer, "y": Integer}`) | |
 | simpleMap | Boolean | False   |
 | useDebris | Boolean | False   |
-| units     | [SRPGMap.Units object](/Reverse/Modules/RevMap#) | None |
+| units     | [SRPGMap.Units](/Reverse/Modules/RevMap#) object | None |
 
 **Return:** String
 
@@ -39,7 +39,7 @@ A module holding several useful functions for generation of map and event pages.
 
 | Parameter    | Type   | Default |
 |--------------|--------|---------|
-| avail        | [Availability object](/Reverse/Modules/Util#) | |
+| avail        | [Availability](/Reverse/Modules/Util#) object | |
 | notification | String | ""      |
 | type         | String | "event" |
 
@@ -51,7 +51,7 @@ A module holding several useful functions for generation of map and event pages.
 
 | Parameter    | Type   | Default |
 |--------------|--------|---------|
-| avail        | [Availability object](/Reverse/Modules/Util#) | |
+| avail        | [Availability](/Reverse/Modules/Util#) object | |
 | notification | String | None    |
 | type         | String | "map"   |
 
@@ -63,7 +63,7 @@ A module holding several useful functions for generation of map and event pages.
 
 | Parameter | Type |
 |-----------|------|
-| SRPGMap   | [SRPGMap object](/Reverse/Modules/RevMap#) |
+| SRPGMap   | [SRPGMap](/Reverse/Modules/RevMap#) object |
 
 **Return:** String
 

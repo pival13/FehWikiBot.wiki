@@ -15,7 +15,7 @@
 
 ----
 
-### MissionsOf(update: str)
+### MissionsOf(update)
 
 | Parameter | Type   |
 |-----------|--------|
@@ -39,54 +39,54 @@ python3 Mission.py [start [end]]
 | SORTING_PATTERN | List (`{"value": Integer, "pattern": String, ("nbQuests": Integer)}`)
 
 ## Internal functions
-### groupQuestJsonToStr(groups: list)
+### groupQuestJsonToStr(groups)
 
 | Parameter | Type |
 |-----------|------|
-| groups    | List ([Group quest object](/Reverse/Modules/RevQuest#)) |
+| groups    | List ([Group quest](/Reverse/Modules/RevQuest#) object) |
 
 **Return:** String
 
 ----
 
-### parseSortValue(quests: dict)
+### parseSortValue(quests)
 
 | Parameter | Type   |
 |-----------|--------|
-| quests    | [Group quest object](/Reverse/Modules/RevQuest#) |
+| quests    | [Group quest](/Reverse/Modules/RevQuest#) object |
 
 **Return:** Integer
 
 ----
 
-### parseStage(quest: dict, startTime: str)
+### parseStage(quest, startTime)
 
 | Parameter | Type   |
 |-----------|--------|
-| quest     | [Quest object](/Reverse/Modules/RevQuest#) |
+| quest     | [Quest](/Reverse/Modules/RevQuest#) object |
 | startTime | String |
 
 **Return:** String
 
 ----
 
-### parseQuests(questDiffs: dict, startTime: str)
+### parseQuests(questDiffs, startTime)
 
 | Parameter  | Type   |
 |------------|--------|
-| questDiffs | `difficulties` field of [Group quest object](/Reverse/Modules/RevQuest#)
+| questDiffs | `difficulties` field of [Group quest](/Reverse/Modules/RevQuest#) object
 | startTime  | String |
 
-**Return:** List ([Wiki's quest object](https://feheroes.fandom.com/wiki/Module:Quest) as String)
+**Return:** List ([Wiki's quest](https://feheroes.fandom.com/wiki/Module:Quest) object as String)
 
 ----
 
-### parseQuestGroup(missions: list)
+### parseQuestGroup(missions)
 
 | Parameter | Type |
 |-----------|------|
-| missions  | List ([Group quest object](/Reverse/Modules/RevQuest#)) |
+| missions  | List ([Group quest](/Reverse/Modules/RevQuest#) object) |
 
-**Return:** List ([Wiki's group quest object](https://feheroes.fandom.com/wiki/Module:Quest))
+**Return:** List ([Wiki's group quest](https://feheroes.fandom.com/wiki/Module:Quest) object)
 
 ----

@@ -66,7 +66,7 @@ python3 scenario.py mapId
 
 | Parameter | Type   |
 |-----------|--------|
-| obj       | [Message object](/Reverse/Modules/RevData#) |
+| obj       | [Message](/Reverse/Modules/RevData#) object |
 | lang      | String |
 
 **Return:** List (String)

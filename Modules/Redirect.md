@@ -6,8 +6,8 @@ A module whose goal is to create redirect from page on the Wiki.
 
 | Name           | Type | Description |
 |----------------|------|-------------|
-| SKILL_DATA     | List ([Skill object](/Reverse/Modules/#)) |             |
-| ACCESSORY_DATA | Dict (String, [Accessory object](/Reverse/Modules/#)) |             |
+| SKILL_DATA     | List ([Skill](/Reverse/Modules/#) object) |             |
+| ACCESSORY_DATA | Dict (String, [Accessory](/Reverse/Modules/#) object) |             |
 
 ## Functions
 

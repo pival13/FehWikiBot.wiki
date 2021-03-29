@@ -6,14 +6,14 @@ A module holding several functions and variables used on most of the other modul
 
 | Name         | Type                                                      | Description  |
 |--------------|-----------------------------------------------------------|--------------|
-| BGMS         | Dict (String, [BGM object](/Reverse/Modules/RevSound#))   | A dictionnary holding informations about the background musics used on maps.<br>Indexed by the map tag (usually a letter and four digits). |
+| BGMS         | Dict (String, [BGM](/Reverse/Modules/RevSound#) object)   | A dictionnary holding informations about the background musics used on maps.<br>Indexed by the map tag (usually a letter and four digits). |
 | DATA         | Dict (String, String)                                     | A dictionnary holding every string used by the game, except unit's lines and scenarios.<br>Indexed by their internal tag, which used to begin with `MID_`. |
 | ERROR        | String                                                    | A special string equals to `ERROR: `, with specials characters which should display the string on a red background on a terminal. |
 | MAX_TIME     | String                                                    | The maximum possible datetime that can fit on a signed 32-bit integer ([Epochalypse](https://en.wikipedia.org/wiki/Year_2038_problem)), on ISO 8601 format. |
 | MIN_TIME     | String                                                    | The minimum possible datetime ([Epoch](https://en.wikipedia.org/wiki/Epoch_(computing))), on ISO 8601 format. |
 | DIFFICULTIES | List (String)                                             | The list of difficulties used on FeH, in increasing difficulties order. |
 | ROMAN        | List (String)                                             | A list of roman numbers, from 0 to 10. 0 is set as the empty-string. |
-| SOUNDS       | Dict (String, [Sound object](/Reverse/Modules/RevSound#)) | A dictionnary holding every sounds used by the game (Background music, sound effect, voice lines).<br>Indexed by their internal tag. |
+| SOUNDS       | Dict (String, [Sound](/Reverse/Modules/RevSound#) object) | A dictionnary holding every sounds used by the game (Background music, sound effect, voice lines).<br>Indexed by their internal tag. |
 | TIME_FORMAT  | String                                                    | The time format to use on [datetime](https://docs.python.org/3/library/datetime.html)'s methods.<br>Corresponds to the ISO 8601 format, which is the one used on the wiki. |
 | TODO         | String                                                    | A special string equals to `TODO: `, with specials characters which should display the string on a yellow background on a terminal. |
 | URL          | String                                                    | The endpoint of the Fire Emblem Heroes' Wiki's API. |
