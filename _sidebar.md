@@ -41,6 +41,7 @@
   - [PoL.py](/Modules/Pawns-of-Loki) (Pawns of Loki)
 - Others
   - [map.py](/Modules/Map)
+  - [Accessory.py](/Modules/Accessory)
   - [Mission.py](/Modules/Mission)
   - [redirect.py](/Modules/Redirect)
   - [plistSplitter.py](/Tools-modules#plistsplitterpy)

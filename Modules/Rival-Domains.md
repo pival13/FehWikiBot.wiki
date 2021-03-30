@@ -12,6 +12,8 @@ A module use to create [Rival Domains](https://feheroes.fandom.com/wiki/Rival_Do
 
 **Return:** String
 
+----
+
 ## \_\_main\_\_
 
 ```bash
@@ -28,6 +30,8 @@ python3 RD.py [mapId]...
 
 **Return:** String
 
+----
+
 ### drawRDMapLayout(mapLayout)
 
 | Parameter | Type               |
@@ -35,6 +39,8 @@ python3 RD.py [mapId]...
 | mapLayout | Object (see below) |
 
 **Return:** String
+
+----
 
 ### RDMapLayout(mapId)
 
@@ -44,6 +50,8 @@ python3 RD.py [mapId]...
 
 **Return:** String
 
+----
+
 ### RDMapInfobox(StageEvent)
 
 | Parameter  | Type   |
@@ -51,3 +59,5 @@ python3 RD.py [mapId]...
 | StageEvent | [StageEvent](/Reverse/Modules/RevMap#) object |
 
 **Return:** String
+
+----

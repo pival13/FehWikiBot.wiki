@@ -18,16 +18,20 @@ A module use to create [Event map](https://feheroes.fandom.com/wiki/Event_maps) 
 
 **Return:** —
 
+----
+
 ### EventMap(mapId, kindUnitWeapon, event, notif)
 
 | Parameter      | Type   | Default |
 |----------------|--------|---------|
-| mapId          | String | None    |
+| mapId          | String |         |
 | kindUnitWeapon | String | None    |
 | event          | String | None    |
 | notif          | String | None    |
 
 **Return:** String
+
+----
 
 ### EventGroup(mapId1, mapId2)
 
@@ -38,6 +42,8 @@ A module use to create [Event map](https://feheroes.fandom.com/wiki/Event_maps) 
 
 **Return:** Dict (String, String)
 
+----
+
 ### exportEventMap(mapId1, mapId2)
 
 | Parameter | Type   | Default |
@@ -46,6 +52,8 @@ A module use to create [Event map](https://feheroes.fandom.com/wiki/Event_maps) 
 | mapId2    | String | None    |
 
 **Return:** —
+
+----
 
 
 ## \_\_main\_\_
@@ -79,6 +87,8 @@ python3 EventMap.py myEvent.json | python3 EventMap.py V0331 V343
 
 **Return:** String
 
+----
+
 ### EventMapInfobox(StageEvent: dict, group: str)
 
 | Parameter  | Type                  |
@@ -87,6 +97,8 @@ python3 EventMap.py myEvent.json | python3 EventMap.py V0331 V343
 | group      | String                |
 
 **Return:** String
+
+----
 
 ### EventUnitData(StageEvent: dict, weaponKind):   
 

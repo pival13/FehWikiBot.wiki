@@ -12,6 +12,8 @@ A module use to create [Squad Assault](https://feheroes.fandom.com/wiki/Squad_As
 
 **Return:** String
 
+----
+
 ### ChainChallengeMap(mapId, StageEvent, index, notif)
 
 | Parameter  | Type    | Default |
@@ -23,6 +25,8 @@ A module use to create [Squad Assault](https://feheroes.fandom.com/wiki/Squad_As
 
 **Return:** String
 
+----
+
 ### ChainChallengeGroup(groupId)
 
 | Parameter | Type   |
@@ -30,6 +34,8 @@ A module use to create [Squad Assault](https://feheroes.fandom.com/wiki/Squad_As
 | groupId   | String |
 
 **Return:** Dict (String, String)
+
+----
 
 ### BlessedGarden(groupId)
 
@@ -52,6 +58,8 @@ python3 DerivedMap.py [mapId | groupId]
 
 **Return:** String
 
+----
+
 ### getRequiredStage(mapId)
 
 | Parameter | Type   |
@@ -59,6 +67,8 @@ python3 DerivedMap.py [mapId | groupId]
 | mapId     | String |
 
 **Return:** [StageScenario](/Reverse/Modules/RevMap#) object
+
+----
 
 ### BasedCC(StageEvent, index)
 
@@ -68,6 +78,8 @@ python3 DerivedMap.py [mapId | groupId]
 | index      | Integer |
 
 **Return:** 
+
+----
 
 ### getDerivedSettings(dMap, groupId, index)
 
@@ -79,6 +91,8 @@ python3 DerivedMap.py [mapId | groupId]
 
 **Return:** [DERIVED_SETTINGS.value](/Tools-modules#derived_settings) object
 
+----
+
 ### MapInfoboxCC(stage, index)
 
 | Parameter | Type    |
@@ -87,6 +101,8 @@ python3 DerivedMap.py [mapId | groupId]
 | index     | Integer |
 
 **Return:** 
+
+----
 
 ### DerivedUnitData(derivedMap, i, newId)
 
@@ -98,6 +114,8 @@ python3 DerivedMap.py [mapId | groupId]
 
 **Return:** String
 
+----
+
 ### UnitDataSA(maps)
 
 | Parameter | Type   |
@@ -105,6 +123,8 @@ python3 DerivedMap.py [mapId | groupId]
 | maps      | [SquentialTrialBind.scenario.maps](https://github.com/HertzDevil/feh-assets-json/blob/book5/files/assets/Common/SRPG/SequentialTrialBind/00_first.json#L19) object |
 
 **Return:** String
+
+----
 
 ### UnitDataCC(stage, index)
 

@@ -12,6 +12,8 @@ A module use to create [Heroic Ordeals](https://feheroes.fandom.com/wiki/Heroic_
 
 **Return:** String
 
+----
+
 ## \_\_main\_\_
 
 ```bash

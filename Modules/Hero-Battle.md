@@ -12,6 +12,8 @@ A module use to create [Grand](https://feheroes.fandom.com/wiki/Grand_Hero_Battl
 
 **Return:** String
 
+----
+
 ### BoundHeroBattle(mapId)
 
 | Parameter | Type   |
@@ -19,6 +21,8 @@ A module use to create [Grand](https://feheroes.fandom.com/wiki/Grand_Hero_Battl
 | mapId     | String |
 
 **Return:** Dict (String, String)
+
+----
 
 ### LegendaryHeroBattle(mapId)
 
@@ -28,6 +32,8 @@ A module use to create [Grand](https://feheroes.fandom.com/wiki/Grand_Hero_Battl
 
 **Return:** String
 
+----
+
 ### LimitedHeroBattle(mapId)
 
 | Parameter | Type   |
@@ -36,6 +42,8 @@ A module use to create [Grand](https://feheroes.fandom.com/wiki/Grand_Hero_Battl
 
 **Return:** Dict (String, String)
 
+----
+
 ### RevivalHeroBattle(mapId)
 
 | Parameter | Type   |
@@ -43,6 +51,8 @@ A module use to create [Grand](https://feheroes.fandom.com/wiki/Grand_Hero_Battl
 | mapId     | String |
 
 **Return:** Dict (String, String)
+
+----
 
 
 ## \_\_main\_\_
@@ -61,6 +71,8 @@ python3 HB.py [mapId]...
 
 **Return:** [Person][] object
 
+----
+
 ### getBHBHero(mapId)
 
 | Parameter | Type   |
@@ -68,6 +80,8 @@ python3 HB.py [mapId]...
 | mapId     | String |
 
 **Return:** List (String)
+
+----
 
 ### HBMapInfobox(StageEvent, group, SRPGMap)
 
@@ -79,6 +93,8 @@ python3 HB.py [mapId]...
 
 **Return:** String
 
+----
+
 ### HBUnitData(StageEvent, SRPGMap, hero)
 
 | Parameter  | Type   |
@@ -88,6 +104,8 @@ python3 HB.py [mapId]...
 | hero       | [Person][] object / List (Person object)
 
 **Return:** String
+
+----
 
 ### LimitedHeroBattleTemplate(StageEvent)
 

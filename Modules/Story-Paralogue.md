@@ -15,6 +15,8 @@ A module use to create [Story](https://feheroes.fandom.com/wiki/Story_Maps) and 
 
 **Return:** String
 
+----
+
 ### ParalogueMap(mapId, StageScenario, index, notif)
 
 | Parameter     | Type    | Default |
@@ -26,6 +28,8 @@ A module use to create [Story](https://feheroes.fandom.com/wiki/Story_Maps) and 
 
 **Return:** String
 
+----
+
 ### StoryGroup(groupId)
 
 | Parameter | Type   |
@@ -34,6 +38,8 @@ A module use to create [Story](https://feheroes.fandom.com/wiki/Story_Maps) and 
 
 **Return:** Dict (String, String)
 
+----
+
 ### ParalogueGroup(groupId)
 
 | Parameter | Type   |
@@ -41,6 +47,8 @@ A module use to create [Story](https://feheroes.fandom.com/wiki/Story_Maps) and 
 | groupId   | String |
 
 **Return:** Dict (String, String)
+
+----
 
 
 ## \_\_main\_\_
@@ -62,6 +70,8 @@ python3 StoryParalogue.py [mapId | groupId]...
 
 **Return:** String
 
+----
+
 ### StoryUnitData(SRPGMap, StageEvent, index)
 
 | Parameter  | Type    |
@@ -71,4 +81,6 @@ python3 StoryParalogue.py [mapId | groupId]...
 | index      | Integer |
 
 **Return:** String
+
+----
 

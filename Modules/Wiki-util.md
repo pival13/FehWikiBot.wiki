@@ -34,11 +34,12 @@ A module holding several useful functions which mainly perform API requests.
 
 ----
 
-### getPageContent(pages)
+### getPageContent(pages, revision)
 
-| Parameter | Type          |
-|-----------|---------------|
-| pages     | List (String) |
+| Parameter | Type          | Default |
+|-----------|---------------|---------|
+| pages     | List (String) |         |
+| revision  | Integer       | 0       |
 
 **Return:** Dict (String, String)
 

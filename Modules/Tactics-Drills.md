@@ -12,6 +12,8 @@ A module use to create [Tactics Drills](https://feheroes.fandom.com/wiki/Tactics
 
 **Return:** String
 
+----
+
 ## \_\_main\_\_
 
 ```bash
@@ -35,6 +37,8 @@ python3 TD.py [mapId]...
 
 **Return:** String
 
+----
+
 ### TDText(mapId)
 
 | Parameter | Type   |
@@ -42,6 +46,8 @@ python3 TD.py [mapId]...
 | mapId     | String |
 
 **Return:** String
+
+----
 
 ### TDUnitData(SRPGMap, StageEvent)
 
@@ -52,6 +58,8 @@ python3 TD.py [mapId]...
 
 **Return:** String
 
+----
+
 ### Solution(field)
 
 | Parameter | Type |
@@ -59,3 +67,5 @@ python3 TD.py [mapId]...
 | field     | [SRPGMap.field](/Reverse/Modules/RevMap#) object |
 
 **Return:** String
+
+----
