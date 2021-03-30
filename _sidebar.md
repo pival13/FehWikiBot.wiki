@@ -27,7 +27,7 @@
   - [RD.py](/Modules/Rival-Domains) (Rival Domains)
   - [EventMap.py](/Modules/Event-maps)
 - Events
-  - [VG.py](/Modules/Voting-Gauntlet) (Voting Gauntlet)
+  - VG.py (Voting Gauntlet)
   - [TT.py](/Modules/Tempest-Trials) (Tempest Trials)
   - TB.py (Tap Battle)
   - GC.py (Grand Conquests)
