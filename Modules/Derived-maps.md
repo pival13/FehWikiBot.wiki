@@ -89,7 +89,7 @@ python3 DerivedMap.py [mapId | groupId]
 | groupId   | String  |
 | index     | Integer |
 
-**Return:** [DERIVED_SETTINGS.value][] object
+**Return:** [DerivedSettings.value][] object
 
 ----
 
@@ -135,8 +135,34 @@ python3 DerivedMap.py [mapId | groupId]
 
 **Return:** String
 
+## DerivedMapSettings.py
+
+[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/DerivedMapSettings.py) which simply holds globals used by `DerivedMap.py`.
+
+### DERIVED_SETTINGS
+
+**Type:** List ([DerivedSettings](#DerivedSettings-object) object)
+
+#### `DerivedSettings` object
+
+```jsonnet
+{
+    "value": List ({
+        "name": String,
+        "diff": List (String),
+        "extraCond": (String, Integer) -> Boolean,
+    }),
+    "mapCond": List (DerivedMap object),
+}
+```
+>[DerivedMap][] object
+
+### REORGANIZED_DERIVED_SETTINGS
+
+**Type:** List ([DerivedSettings](#DerivedSettings-object) object)
+
 [StageScenario]: /Reverse/Modules/RevMap#
 [SequentialTrialStory]: https://github.com/HertzDevil/feh-assets-json/tree/book5/files/assets/Common/SRPG/SequentialTrialMainStory
 [DerivedMap]: https://github.com/HertzDevil/feh-assets-json/blob/book5/files/assets/Common/SRPG/SequentialTrialMainStory/00_first.json#L27
 [SquentialTrialBind.scenario.maps]: https://github.com/HertzDevil/feh-assets-json/blob/book5/files/assets/Common/SRPG/SequentialTrialBind/00_first.json#L19
-[DERIVED_SETTINGS.value]: /Tools-modules#derived_settings
+[DerivedSettings.value]: #DerivedSettings-object

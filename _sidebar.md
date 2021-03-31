@@ -1,15 +1,10 @@
-### [Home](home)
-
-- [Tools modules](/Tools-modules)
-- [Page creation modules](/Page-creation)
-
-----
+### [Home](/home)
 
 - [Mains](/Mains)
 - [Functions](/Functions)
 - [Global variables](/Global-variables)
 
-### Modules
+### [Modules](/Modules)
 
 - Util
   - [util.py](/Modules/Util)
@@ -22,7 +17,7 @@
   - [TD.py](/Modules/Tactics-Drills) (Tactics Drills)
   - [HO.py](/Modules/Heroic-Ordeals) (Heroic Ordeal)
   - [DerivedMap.py](/Modules/Derived-maps)
-    - [DerivedMapSettings.py](/Tools-modules#derivedmapsettingspy)
+    - [DerivedMapSettings.py](/Modules/Derived-maps#derivedmapsettingspy)
   - [HB.py](/Modules/Hero-Battle) (* Hero Battle)
   - [RD.py](/Modules/Rival-Domains) (Rival Domains)
   - [EventMap.py](/Modules/Event-maps)

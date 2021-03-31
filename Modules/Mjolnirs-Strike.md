@@ -22,6 +22,8 @@ python3 MS.py
 
 ### MSResult.py
 
+[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/MSResult.py) use to update result on existing Mjölnir's Strike pages.
+
 ```bash
 python3 MSResult.py [MS_number]...
 ```
