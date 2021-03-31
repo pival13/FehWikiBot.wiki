@@ -1,4 +1,4 @@
-A module whose only purpose is to parse a reward object.
+[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/reward.py) whose only purpose is to parse a reward object.
 
 [[_TOC_]]
 
@@ -15,7 +15,7 @@ A module whose only purpose is to parse a reward object.
 
 | Parameter | Type |
 |-----------|------|
-| rewards   | [Reward](/Reverse/Modules/Util#) object
+| rewards   | [Reward][] object
 
 **Return:** String
 
@@ -31,3 +31,5 @@ A module whose only purpose is to parse a reward object.
 | THRONE       | List (String)         |             |
 | AETHER_STONE | Dict (String, String) |             |
 | DIVINE CODES | Dict (String, String) |             |
+
+[Reward]: /Reverse/Modules/Util#

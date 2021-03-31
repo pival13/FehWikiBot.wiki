@@ -1,4 +1,4 @@
-A module holding several useful functions for generation of map and event pages.
+[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/mapUtil.py) holding several useful functions for generation of map and event pages.
 
 [[_TOC_]]
 
@@ -6,7 +6,7 @@ A module holding several useful functions for generation of map and event pages.
 
 | Name    | Type          | Description |
 |---------|---------------|-------------|
-| WEAPONS | Dict (String, [Skill](/Reverse/Modules/RevSkill#) object) |  |
+| WEAPONS | Dict (String, [Skill][] object) |  |
 | REFINED | List (String) |  |
 
 ## Functions
@@ -15,10 +15,10 @@ A module holding several useful functions for generation of map and event pages.
 
 | Parameter | Type    | Default |
 |-----------|---------|---------|
-| field     | [SRPGMap.Field](/Reverse/Modules/RevMap#) object +<br>2 Lists (`{"x": Integer, "y": Integer}`) | |
+| field     | [SRPGMap.Field][] object +<br>2 Lists (`{"x": Integer, "y": Integer}`) | |
 | simpleMap | Boolean | False   |
 | useDebris | Boolean | False   |
-| units     | [SRPGMap.Units](/Reverse/Modules/RevMap#) object | None |
+| units     | [SRPGMap.Units][] object | None |
 
 **Return:** String
 
@@ -39,7 +39,7 @@ A module holding several useful functions for generation of map and event pages.
 
 | Parameter    | Type   | Default |
 |--------------|--------|---------|
-| avail        | [Availability](/Reverse/Modules/Util#) object | |
+| avail        | [Availability][] object | |
 | notification | String | ""      |
 | type         | String | "event" |
 
@@ -51,7 +51,7 @@ A module holding several useful functions for generation of map and event pages.
 
 | Parameter    | Type   | Default |
 |--------------|--------|---------|
-| avail        | [Availability](/Reverse/Modules/Util#) object | |
+| avail        | [Availability][] object | |
 | notification | String | None    |
 | type         | String | "map"   |
 
@@ -63,7 +63,7 @@ A module holding several useful functions for generation of map and event pages.
 
 | Parameter | Type |
 |-----------|------|
-| SRPGMap   | [SRPGMap](/Reverse/Modules/RevMap#) object |
+| SRPGMap   | [SRPGMap][] object |
 
 **Return:** String
 
@@ -132,3 +132,9 @@ python3 mapUtil.py tag1 [tag2]
 **Return:** String
 
 ----
+
+[Availability]: /Reverse/Modules/Util#
+[Skill]: /Reverse/Modules/RevSkill#
+[SRPGMap]: /Reverse/Modules/RevMap#
+[SRPGMap.Field]: /Reverse/Modules/RevMap#
+[SRPGMap.Units]: /Reverse/Modules/RevMap#

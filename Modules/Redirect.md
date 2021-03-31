@@ -1,13 +1,13 @@
-A module whose goal is to create redirect from page on the Wiki.
+[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/redirect.py) whose goal is to create redirect from page on the Wiki.
 
 [[_TOC_]]
 
 ## Globals
 
-| Name           | Type | Description |
-|----------------|------|-------------|
-| SKILL_DATA     | List ([Skill](/Reverse/Modules/#) object) |             |
-| ACCESSORY_DATA | Dict (String, [Accessory](/Reverse/Modules/#) object) |             |
+| Name           | Type                                | Description |
+|----------------|-------------------------------------|-------------|
+| SKILL_DATA     | List ([Skill][] object)             |             |
+| ACCESSORY_DATA | Dict (String, [Accessory][] object) |             |
 
 ## Functions
 
@@ -60,3 +60,6 @@ python3 redirect.py [time]
 **Return:** String
 
 ----
+
+[Skill]: /Reverse/Modules/#
+[Accessory]: /Reverse/Modules/#

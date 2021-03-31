@@ -1,12 +1,12 @@
-A module used to create element related to story.
+[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/scenario.py) used to create element related to story.
 
 [[_TOC_]]
 
 ## Globals
 
-| Name       | Type | Description |
-|------------|------|-------------|
-| UNIT_IMAGE | Dict (String, [Person](/Reverse/Module/RevUnit#)/[Enemy](/Reverse/Module/RevUnit#) object) |  |
+| Name       | Type                                       | Description |
+|------------|--------------------------------------------|-------------|
+| UNIT_IMAGE | Dict (String, [Person][]/[Enemy][] object) |  |
 
 ## Functions
 
@@ -64,11 +64,15 @@ python3 scenario.py mapId
 
 ### parseStructure(obj, lang)
 
-| Parameter | Type   |
-|-----------|--------|
-| obj       | [Message](/Reverse/Modules/RevData#) object |
-| lang      | String |
+| Parameter | Type               |
+|-----------|--------------------|
+| obj       | [Message][] object |
+| lang      | String             |
 
 **Return:** List (String)
 
 ----
+
+[Person]: /Reverse/Module/RevUnit#
+[Enemy]: /Reverse/Module/RevUnit#
+[Message]: /Reverse/Modules/RevData#

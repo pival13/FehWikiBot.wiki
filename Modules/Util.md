@@ -1,4 +1,4 @@
-A module holding several functions and variables used on most of the other modules.
+[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/util.py) holding several functions and variables used on most of the other modules.
 
 [[_TOC_]]
 

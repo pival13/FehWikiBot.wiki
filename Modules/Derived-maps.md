@@ -1,4 +1,4 @@
-A module use to create [Squad Assault](https://feheroes.fandom.com/wiki/Squad_Assault) and [Chain Challenge](https://feheroes.fandom.com/wiki/Chain_Challenge) pages.
+[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/DerivedMap.py) use to create [Squad Assault](https://feheroes.fandom.com/wiki/Squad_Assault) and [Chain Challenge](https://feheroes.fandom.com/wiki/Chain_Challenge) pages.
 
 [[_TOC_]]
 
@@ -19,7 +19,7 @@ A module use to create [Squad Assault](https://feheroes.fandom.com/wiki/Squad_As
 | Parameter  | Type    | Default |
 |------------|---------|---------|
 | mapId      | String  |         |
-| StageEvent | [SequentialTrialStory](https://github.com/HertzDevil/feh-assets-json/tree/book5/files/assets/Common/SRPG/SequentialTrialMainStory) object | None |
+| StageEvent | [SequentialTrialStory][] object | None |
 | index      | Integer | None    |
 | notif      | String  | ""      |
 
@@ -66,7 +66,7 @@ python3 DerivedMap.py [mapId | groupId]
 |-----------|--------|
 | mapId     | String |
 
-**Return:** [StageScenario](/Reverse/Modules/RevMap#) object
+**Return:** [StageScenario][] object
 
 ----
 
@@ -74,7 +74,7 @@ python3 DerivedMap.py [mapId | groupId]
 
 | Parameter  | Type    |
 |------------|---------|
-| StageEvent | [SequentialTrialStory](https://github.com/HertzDevil/feh-assets-json/tree/book5/files/assets/Common/SRPG/SequentialTrialMainStory) object |
+| StageEvent | [SequentialTrialStory][] object (`Main` or `Side` independently) |
 | index      | Integer |
 
 **Return:** 
@@ -85,11 +85,11 @@ python3 DerivedMap.py [mapId | groupId]
 
 | Parameter | Type    |
 |-----------|---------|
-| dMap      | List ([DerivedMap](https://github.com/HertzDevil/feh-assets-json/blob/book5/files/assets/Common/SRPG/SequentialTrialMainStory/00_first.json#L27) object) |
+| dMap      | List ([DerivedMap][] object) |
 | groupId   | String  |
 | index     | Integer |
 
-**Return:** [DERIVED_SETTINGS.value](/Tools-modules#derived_settings) object
+**Return:** [DERIVED_SETTINGS.value][] object
 
 ----
 
@@ -97,7 +97,7 @@ python3 DerivedMap.py [mapId | groupId]
 
 | Parameter | Type    |
 |-----------|---------|
-| stage     | [SequentialTrialStory](https://github.com/HertzDevil/feh-assets-json/tree/book5/files/assets/Common/SRPG/SequentialTrialMainStory) object |
+| stage     | [SequentialTrialStory][] object |
 | index     | Integer |
 
 **Return:** 
@@ -108,7 +108,7 @@ python3 DerivedMap.py [mapId | groupId]
 
 | Parameter  | Type    |
 |------------|---------|
-| derivedMap | List ([DerivedMap](https://github.com/HertzDevil/feh-assets-json/blob/book5/files/assets/Common/SRPG/SequentialTrialMainStory/00_first.json#L27) object) |
+| derivedMap | List ([DerivedMap][] object) |
 | i          | Integer |
 | newId      | String  |
 
@@ -120,7 +120,7 @@ python3 DerivedMap.py [mapId | groupId]
 
 | Parameter | Type   |
 |-----------|--------|
-| maps      | [SquentialTrialBind.scenario.maps](https://github.com/HertzDevil/feh-assets-json/blob/book5/files/assets/Common/SRPG/SequentialTrialBind/00_first.json#L19) object |
+| maps      | [SquentialTrialBind.scenario.maps][] object |
 
 **Return:** String
 
@@ -130,7 +130,13 @@ python3 DerivedMap.py [mapId | groupId]
 
 | Parameter | Type    |
 |-----------|---------|
-| stage     | [SequentialTrialStory](https://github.com/HertzDevil/feh-assets-json/tree/book5/files/assets/Common/SRPG/SequentialTrialMainStory) object
+| stage     | [SequentialTrialStory][] object
 | index     | Integer |
 
 **Return:** String
+
+[StageScenario]: /Reverse/Modules/RevMap#
+[SequentialTrialStory]: https://github.com/HertzDevil/feh-assets-json/tree/book5/files/assets/Common/SRPG/SequentialTrialMainStory
+[DerivedMap]: https://github.com/HertzDevil/feh-assets-json/blob/book5/files/assets/Common/SRPG/SequentialTrialMainStory/00_first.json#L27
+[SquentialTrialBind.scenario.maps]: https://github.com/HertzDevil/feh-assets-json/blob/book5/files/assets/Common/SRPG/SequentialTrialBind/00_first.json#L19
+[DERIVED_SETTINGS.value]: /Tools-modules#derived_settings

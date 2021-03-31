@@ -1,4 +1,4 @@
-A module use to create [Tactics Drills](https://feheroes.fandom.com/wiki/Tactics_Drills) pages.
+[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/TD.py) use to create [Tactics Drills](https://feheroes.fandom.com/wiki/Tactics_Drills) pages.
 
 [[_TOC_]]
 
@@ -30,10 +30,10 @@ python3 TD.py [mapId]...
 
 ### TDMapInfobox(stage, field)
 
-| Parameter | Type |
-|-----------|------|
-| stage     | [StagePuzzle](/Reverse/Modules/RevMap#) object |
-| field     | [SRPGMap.field](/Reverse/Modules/RevMap#) object |
+| Parameter | Type                     |
+|-----------|--------------------------|
+| stage     | [StagePuzzle][] object   |
+| field     | [SRPGMap.field][] object |
 
 **Return:** String
 
@@ -51,10 +51,10 @@ python3 TD.py [mapId]...
 
 ### TDUnitData(SRPGMap, StageEvent)
 
-| Parameter  | Type |
-|------------|------|
-| SRPGMap    | [SRPGMap](/Reverse/Modules/RevMap#) object |
-| StageEvent | [StagePuzzle](/Reverse/Modules/RevMap#) object |
+| Parameter  | Type                   |
+|------------|------------------------|
+| SRPGMap    | [SRPGMap][] object     |
+| StageEvent | [StagePuzzle][] object |
 
 **Return:** String
 
@@ -62,10 +62,14 @@ python3 TD.py [mapId]...
 
 ### Solution(field)
 
-| Parameter | Type |
-|-----------|------|
-| field     | [SRPGMap.field](/Reverse/Modules/RevMap#) object |
+| Parameter | Type                     |
+|-----------|--------------------------|
+| field     | [SRPGMap.field][] object |
 
 **Return:** String
 
 ----
+
+[StagePuzzle]: /Reverse/Modules/RevMap#
+[SRPGMap]: /Reverse/Modules/RevMap#
+[SRPGMap.field]: /Reverse/Modules/RevMap#

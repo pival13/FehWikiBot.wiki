@@ -1,4 +1,4 @@
-A module use to create [Rival Domains](https://feheroes.fandom.com/wiki/Rival_Domains) pages.
+[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/RD.py) use to create [Rival Domains](https://feheroes.fandom.com/wiki/Rival_Domains) pages.
 
 [[_TOC_]]
 
@@ -56,8 +56,10 @@ python3 RD.py [mapId]...
 
 | Parameter  | Type   |
 |------------|--------|
-| StageEvent | [StageEvent](/Reverse/Modules/RevMap#) object |
+| StageEvent | [StageEvent][] object |
 
 **Return:** String
 
 ----
+
+[StageEvent]: /Reverse/Modules/RevMap#

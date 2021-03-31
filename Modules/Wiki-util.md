@@ -1,4 +1,4 @@
-A module holding several useful functions which mainly perform API requests.
+[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/wikiUtil.py) holding several useful functions which mainly perform API requests.
 
 [[_TOC_]]
 

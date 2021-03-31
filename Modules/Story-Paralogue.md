@@ -1,4 +1,4 @@
-A module use to create [Story](https://feheroes.fandom.com/wiki/Story_Maps) and [Paralogue](https://feheroes.fandom.com/wiki/Paralogues) map pages.
+[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/StoryParalogue.py) use to create [Story](https://feheroes.fandom.com/wiki/Story_Maps) and [Paralogue](https://feheroes.fandom.com/wiki/Paralogues) map pages.
 
 [[_TOC_]]
 
@@ -6,12 +6,12 @@ A module use to create [Story](https://feheroes.fandom.com/wiki/Story_Maps) and 
 
 ### StoryMap(mapId, StageScenario, index, notif)
 
-| Parameter     | Type    | Default |
-|---------------|---------|---------|
-| mapId         | String  |         |
-| StageScenario | [StageScenario](/Reverse/Modules/RevMap#) object | None |
-| index         | Integer | None    |
-| notif         | String  | ""      |
+| Parameter     | Type                     | Default |
+|---------------|--------------------------|---------|
+| mapId         | String                   |         |
+| StageScenario | [StageScenario][] object | None    |
+| index         | Integer                  | None    |
+| notif         | String                   | ""      |
 
 **Return:** String
 
@@ -19,12 +19,12 @@ A module use to create [Story](https://feheroes.fandom.com/wiki/Story_Maps) and 
 
 ### ParalogueMap(mapId, StageScenario, index, notif)
 
-| Parameter     | Type    | Default |
-|---------------|---------|---------|
-| mapId         | String  |         |
-| StageScenario | [StageScenario](/Reverse/Modules/RevMap#) object | None |
-| index         | Integer | None    |
-| notif         | String  | ""      |
+| Parameter     | Type                     | Default |
+|---------------|--------------------------|---------|
+| mapId         | String                   |         |
+| StageScenario | [StageScenario][] object | None    |
+| index         | Integer                  | None    |
+| notif         | String                   | ""      |
 
 **Return:** String
 
@@ -61,12 +61,12 @@ python3 StoryParalogue.py [mapId | groupId]...
 
 ### StoryMapInfobox(stage, field, mapId, index)
 
-| Parameter | Type    |
-|-----------|---------|
-| stage     | [StageScenario](/Reverse/Modules/RevMap#) object |
-| field     | [SRPGMap.field](/Reverse/Modules/RevMap#) object |
-| mapId     | String  |
-| index     | Integer |
+| Parameter | Type                     |
+|-----------|--------------------------|
+| stage     | [StageScenario][] object |
+| field     | [SRPGMap.field][] object |
+| mapId     | String                   |
+| index     | Integer                  |
 
 **Return:** String
 
@@ -74,13 +74,16 @@ python3 StoryParalogue.py [mapId | groupId]...
 
 ### StoryUnitData(SRPGMap, StageEvent, index)
 
-| Parameter  | Type    |
-|------------|---------|
-| SRPGMap    | [SRPGMap](/Reverse/Modules/RevMap#) object |
-| StageEvent | [StageScenario](/Reverse/Modules/RevMap#) object |
-| index      | Integer |
+| Parameter  | Type                     |
+|------------|--------------------------|
+| SRPGMap    | [SRPGMap][] object       |
+| StageEvent | [StageScenario][] object |
+| index      | Integer                  |
 
 **Return:** String
 
 ----
 
+[StageScenario]: /Reverse/Modules/RevMap#
+[SRPGMap]: /Reverse/Modules/RevMap#
+[SRPGMap.field]: /Reverse/Modules/RevMap#

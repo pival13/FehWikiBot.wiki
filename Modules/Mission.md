@@ -1,4 +1,4 @@
-
+[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/Mission.py) use to create quests objects, usable with [Module:Quests](https://feheroes.fandom.com/wiki/Module:Quest).
 
 [[_TOC_]]
 
@@ -43,7 +43,7 @@ python3 Mission.py [start [end]]
 
 | Parameter | Type |
 |-----------|------|
-| groups    | List ([Group quest](/Reverse/Modules/RevQuest#) object) |
+| groups    | List ([Group quest][] object) |
 
 **Return:** String
 
@@ -53,7 +53,7 @@ python3 Mission.py [start [end]]
 
 | Parameter | Type   |
 |-----------|--------|
-| quests    | [Group quest](/Reverse/Modules/RevQuest#) object |
+| quests    | [Group quest][] object |
 
 **Return:** Integer
 
@@ -63,7 +63,7 @@ python3 Mission.py [start [end]]
 
 | Parameter | Type   |
 |-----------|--------|
-| quest     | [Quest](/Reverse/Modules/RevQuest#) object |
+| quest     | [Quest][] object |
 | startTime | String |
 
 **Return:** String
@@ -74,7 +74,7 @@ python3 Mission.py [start [end]]
 
 | Parameter  | Type   |
 |------------|--------|
-| questDiffs | `difficulties` field of [Group quest](/Reverse/Modules/RevQuest#) object
+| questDiffs | `difficulties` field of [Group quest][] object
 | startTime  | String |
 
 **Return:** List ([Wiki's quest](https://feheroes.fandom.com/wiki/Module:Quest) object as String)
@@ -85,8 +85,11 @@ python3 Mission.py [start [end]]
 
 | Parameter | Type |
 |-----------|------|
-| missions  | List ([Group quest](/Reverse/Modules/RevQuest#) object) |
+| missions  | List ([Group quest][] object) |
 
 **Return:** List ([Wiki's group quest](https://feheroes.fandom.com/wiki/Module:Quest) object)
 
 ----
+
+[Quest]: /Reverse/Modules/RevQuest#
+[Group quest]: /Reverse/Modules/RevQuest#
