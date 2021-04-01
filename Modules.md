@@ -1,5 +1,40 @@
 
 
+## Personal data
+
+A module that is necessary but not provided, as they required personal information specific to each. It is use to get informations such as the location of the Fire Emblem Heroes files, or the user who will be use to perform posts.
+
+For sensitiv information, such as password, it is recommand to store them on your environnement, and get them with `os.environ`.
+
+The following globals are needed in order to use any other modules:
+
+* `USER`: The Gamepedia/Fandom user name.
+* `BOT`: The name of the bot. See [Special:BotPasswords](https://feheroes.fandom.com/wiki/Special:BotPasswords) for more information about bot creation.
+* `PASSWD`: The password of the bot.
+* `JSON_ASSETS_DIR_PATH`: The absolute path to the [`feh-assets-json`](https://github.com/HertzDevil/feh-assets-json)`/files/assets` folder on your device.
+* `BINLZ_ASSETS_DIR_PATH`: The absolute path to the assets folder containing the unaltered binaries of the Fire Emblem Heroes assets on your device. You can follow the instructions on [this page](https://feheroes.fandom.com/wiki/Fire_Emblem_Heroes_Wiki:Extracting_game_assets) in order to get these.
+
+The following variables are also recommended, as they may be needed at a later date:
+
+* `WEBP_ASSETS_DIR_PATH`: The absolute path to the assets folder containing the unaltered files of the Fire Emblem Heroes assets on your device. If you extract data yourselves, it will be the same as `BINLZ_ASSETS_DIR_PATH`.
+* `APK_ASSETS_DIR_PATH`: The absolute path to the assets folder of the Fire Emblem Heroes APK on your device. You can follow the same steps as above to get them, while navigating to folder `app` instead of `data`.
+
+An example of this file can be:
+```py
+#! /usr/bin/env python3
+
+from os import environ
+from os.path import realpath, dirname
+
+USER = environ["FEH_WIKI_USERNAME"]
+BOT = environ["FEH_WIKI_BOT"]
+PASSWD = environ["FEH_WIKI_BOT_PASSWD"]
+BINLZ_ASSETS_DIR_PATH = environ["EMULATOR_ROOT"] + "/data/com.nintendo.zaba/files/assets/"
+WEBP_ASSETS_DIR_PATH = BINLZ_ASSETS_DIR_PATH
+JSON_ASSETS_DIR_PATH = dirname(realpath(__file__)) + "/feh-assets-json/files/assets/"
+APK_ASSETS_DIR_PATH = environ["EMULATOR_ROOT"] + "/app/com.nintendo.zaba-1/base.apk/assets/"
+```
+
 ## Utils
 
 ### [util.py](/Modules/Util)

@@ -22,9 +22,9 @@ python3 TT.py [mapId | tag_update]...
 
 ## Internal globals
 
-| Name            | Type          | Description |
-|-----------------|---------------|-------------|
-| TT_DIFFICULTIES | List (String) | |
+### TT_DIFFICULTIES
+
+**Type:** List (String)
 
 ## Internal functions
 

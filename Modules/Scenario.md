@@ -4,9 +4,9 @@
 
 ## Globals
 
-| Name       | Type                                       | Description |
-|------------|--------------------------------------------|-------------|
-| UNIT_IMAGE | Dict (String, [Person][]/[Enemy][] object) |  |
+### UNIT_IMAGE
+
+**Type:** Dict (String, [Person][]/[Enemy][] object)
 
 ## Functions
 

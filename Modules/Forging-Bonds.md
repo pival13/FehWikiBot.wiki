@@ -32,6 +32,10 @@ python3 FB.py [tag_update]...
 
 ## Internal globals
 
+### FB_COLOR
+
+**Type:** List (String)
+
 ## Internal Function
 
 ### FBInfobox(data)

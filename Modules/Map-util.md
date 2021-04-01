@@ -4,10 +4,13 @@
 
 ## Globals
 
-| Name    | Type          | Description |
-|---------|---------------|-------------|
-| WEAPONS | Dict (String, [Skill][] object) |  |
-| REFINED | List (String) |  |
+### WEAPONS
+
+**Type:** Dict (String, [Skill][] object)
+
+### REFINED
+
+**Type:** List (String)
 
 ## Functions
 
@@ -90,12 +93,37 @@ python3 mapUtil.py tag1 [tag2]
 
 ## Internal globals
 
-| Name            | Type                                 | Description |
-|-----------------|--------------------------------------|-------------|
-| REFINED_TYPE    | Dict (Integer, String)               |  |
-| USE_ALLY_STATS  | List (String)                        |  |
-| USE_ENEMY_STATS | List (String)                        |  |
-| allLanguages    | Dict (String, Dict (String, String)) |  |
+### REFINED_TYPE
+
+**Type:** Dict (Integer, String)
+
+### USE_ALLY_STATS
+
+**Type:** List (String)
+
+### USE_ENEMY_STATS
+
+**Type:** List (String)
+
+### allLanguages
+
+**Type:** Dict (String, [Language](#Language-object) object)
+
+#### Language object
+
+```jsonnet
+{
+    "USEN": String,
+    "JPJA": String,
+    "EUDE": String,
+    "EUES": String,
+    "USES": String,
+    "EUFR": String,
+    "EUIT": String,
+    "TWZH": String,
+    "USPT": String,
+}
+```
 
 ## Internal functions
 

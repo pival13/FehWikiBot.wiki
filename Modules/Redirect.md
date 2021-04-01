@@ -4,10 +4,13 @@
 
 ## Globals
 
-| Name           | Type                                | Description |
-|----------------|-------------------------------------|-------------|
-| SKILL_DATA     | List ([Skill][] object)             |             |
-| ACCESSORY_DATA | Dict (String, [Accessory][] object) |             |
+### SKILL_DATA
+
+**Type:** List ([Skill][] object)
+
+### ACCESSORY_DATA
+
+**Type:** Dict (String, [Accessory][] object)
 
 ## Functions
 

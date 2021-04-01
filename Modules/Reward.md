@@ -4,10 +4,13 @@
 
 ## Globals
 
-| Name   | Type          | Description |
-|--------|---------------|-------------|
-| MOVE   | List (String) |             |
-| WEAPON | List (String) |             |
+### MOVE
+
+**Type:** List (String)
+
+### WEAPON
+
+**Type:** List (String)
 
 ## Functions
 
@@ -21,15 +24,40 @@
 
 ## Internal globals
 
-| Name         | Type                  | Description |
-|--------------|-----------------------|-------------|
-| ITEM_KIND    | List (String)         |             |
-| AA_ITEM      | List (String)         |             |
-| COLOR        | List (String)         |             |
-| ELEMENT      | List (String)         |             |
-| FB_RANK      | List (String)         |             |
-| THRONE       | List (String)         |             |
-| AETHER_STONE | Dict (String, String) |             |
-| DIVINE CODES | Dict (String, String) |             |
+### ITEM_KIND
+
+**Type:** List (String)
+
+### AA_ITEM
+
+**Type:** List (String)
+
+### COLOR
+
+**Type:** List (String)
+
+### ELEMENT
+
+**Type:** List (String)
+
+### FB_RANK
+
+**Type:** List (String)
+
+### THRONE
+
+**Type:** List (String)
+
+### AETHER_STONE
+
+**Type:** Dict (String, String)
+
+**May disappear due to its uselessness**
+
+### DIVINE_CODES
+
+**Type:** Dict (String, String)
+
+**Is currently empty, so may soon disappear**
 
 [Reward]: /Reverse/Modules/Util#

@@ -22,9 +22,9 @@ python3 HO.py [mapId]...
 
 ## Internal globals
 
-| Name       | Type                 | Description |
-|------------|----------------------|-------------|
-| SERIES_BGM | List (List (String)) |  |
+### SERIES_BGM
+
+**Type:** List (List (String))
 
 ## Internal functions
 

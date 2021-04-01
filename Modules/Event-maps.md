@@ -4,9 +4,9 @@
 
 ## Globals
 
-| name  | Type | Description |
-|-------|------|-------------|
-| UNITS | Dict (String, [Person][] / [Enemy][] object) | |
+### UNITS
+
+**Type:** Dict (String, [Person][] / [Enemy][] object)
 
 ## Functions
 
@@ -69,11 +69,17 @@ python3 EventMap.py myEvent.json | python3 EventMap.py V0331 V343
 
 ## Internal globals
 
-| name        | Type                 | Description |
-|-------------|----------------------|-------------|
-| WEAPON_TYPE | List (String)        | |
-| MAGIC_TYPE  | List (List (String)) | |
-| BEAST_TYPE  | List (String)        | |
+### WEAPON_TYPE
+
+**Type:** List (String)
+
+### MAGIC_TYPE
+
+**Type:** List (List (String))
+
+### BEAST_TYPE
+
+**Type:** List (String)
 
 ## Internal functions
 

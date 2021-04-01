@@ -4,9 +4,9 @@
 
 ## Globals
 
-| Name            | Type                   | Description |
-|-----------------|------------------------|-------------|
-| WEAPON_CATEGORY | Dict (Integer, String) | |
+### WEAPON_CATEGORY
+
+**Type:** Dict (Integer, String)
 
 ## Functions
 

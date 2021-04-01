@@ -34,14 +34,24 @@
 
 ----
 
-### getPageContent(pages, revision)
+### getPageContent(pages)
 
-| Parameter | Type          | Default |
-|-----------|---------------|---------|
-| pages     | List (String) |         |
-| revision  | Integer       | 0       |
+| Parameter | Type          |
+|-----------|---------------|
+| pages     | List (String) |
 
 **Return:** Dict (String, String)
+
+----
+
+### getPageRevision(page, revision)
+
+| Parameter | Type    |
+|-----------|---------|
+| page      | String  |
+| revision  | Integer |
+
+**Return:** String
 
 ----
 
@@ -98,9 +108,8 @@
 
 ----
 
-
 ## Internal globals
 
-| Name | Type   | Description |
-|------|------|---------------|
-| now  | [Datetime](https://docs.python.org/3/library/datetime.html#datetime-objects) object | |
+### now
+
+**Type:** [Datetime](https://docs.python.org/3/library/datetime.html#datetime-objects) object

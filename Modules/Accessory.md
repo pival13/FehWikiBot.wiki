@@ -32,9 +32,9 @@ python3 Accessory.py [tag_update | sprite_name]...
 
 ## Internal globals
 
-| Name           | Type          | Description |
-|----------------|---------------|-------------|
-| ACCESSORY_TYPE | List (String) |
+### ACCESSORY_TYPE
+
+**Type:** List (String)
 
 ## Internal functions
 

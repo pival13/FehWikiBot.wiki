@@ -22,9 +22,9 @@ python3 TD.py [mapId]...
 
 ## Internal globals
 
-| Name    | Type          | Description |
-|---------|---------------|-------------|
-| TD_KIND | List (String) |  |
+### TD_KIND
+
+**Type:** List (String)
 
 ## Internal functions
 

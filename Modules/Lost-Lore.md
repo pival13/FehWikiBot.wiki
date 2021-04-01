@@ -22,9 +22,11 @@ python3 LL.py [update_tag]...
 
 ## Internal globals
 
-| Name       | Type           | Description |
-|------------|----------------|-------------|
-| extraTeams | List (Integer) | **This will eventually disappear** |
+### extraTeams
+
+**Type:** List (Integer)
+
+**This will eventually disappear**
 
 ## Internal function
 

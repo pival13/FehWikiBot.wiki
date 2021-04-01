@@ -34,9 +34,16 @@ python3 Mission.py [start [end]]
 
 ## Internal globals
 
-| Name            | Type | Descripton |
-|-----------------|------|------------|
-| SORTING_PATTERN | List (`{"value": Integer, "pattern": String, ("nbQuests": Integer)}`)
+### SORTING_PATTERN
+
+**Type:** List (below object)
+```jsonnet
+{
+    "value": Integer,
+    "pattern": String,
+    "nbQuests": Integer (Optional)
+}
+```
 
 ## Internal functions
 ### groupQuestJsonToStr(groups)
