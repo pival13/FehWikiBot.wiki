@@ -1,4 +1,5 @@
 
+[[_TOC_]]
 
 ## Personal data
 
@@ -33,6 +34,26 @@ BINLZ_ASSETS_DIR_PATH = environ["EMULATOR_ROOT"] + "/data/com.nintendo.zaba/file
 WEBP_ASSETS_DIR_PATH = BINLZ_ASSETS_DIR_PATH
 JSON_ASSETS_DIR_PATH = dirname(realpath(__file__)) + "/feh-assets-json/files/assets/"
 APK_ASSETS_DIR_PATH = environ["EMULATOR_ROOT"] + "/app/com.nintendo.zaba-1/base.apk/assets/"
+```
+
+## Bot scripts
+
+### [map.py](/Modules/Map)
+
+A script which generate pages of given map's ids and update's tags.
+
+### [redirect.py](/Modules/Redirect)
+
+A script which will create redirect pages for uploaded files.
+
+### plistSplitter.py
+
+[A script](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/plistSplitter.py) which read each `.plist` files passed as parameters, look for the associated `.png` file, and split this one according to the plist.
+
+Save each files on the directory `../Cropped/`, and fail when it cannot save files.
+
+```bash
+python3 plistSplitter.py [plist [...]]
 ```
 
 ## Utils
@@ -129,24 +150,3 @@ Define functions to create [Accessory](https://feheroes.fandom.com/wiki/Accessor
 ### [Mission.py](/Modules/Mission)
 
 Define functions to create [Quests objects](https://feheroes.fandom.com/wiki/Module:Quest#defineQuest), which are use to generate [Quests](https://feheroes.fandom.com/wiki/Quests_and_Missions) on the wiki.
-
-## Bot scripts
-
-### [map.py](/Modules/Map)
-
-A script which generate pages of given map's ids and update's tags.
-
-### [redirect.py](/Modules/Redirect)
-
-A script which will create redirect pages for uploaded files.
-
-### plistSplitter.py
-
-[A script](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/plistSplitter.py) which read each `.plist` files passed as parameters, look for the associated `.png` file, and split this one according to the plist.
-
-Save each files on the directory `../Cropped/`, and fail when it cannot save files.
-
-```bash
-python3 plistSplitter.py [plist [...]]
-```
-
