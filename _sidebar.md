@@ -39,6 +39,7 @@
   - [Accessory.py](/Modules/Accessory)
   - [Mission.py](/Modules/Mission)
   - [redirect.py](/Modules/Redirect)
+  - [categorize.py](/Modules/Categorize)
   - [plistSplitter.py](/Tools-modules#plistsplitterpy)
 
 ### [Reverse-Engineer](/Reverse/home)

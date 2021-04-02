@@ -46,6 +46,10 @@ A script which generate pages of given map's ids and update's tags.
 
 A script which will create redirect pages for uploaded files.
 
+### [categorize.py](/Modules/Categorize)
+
+A script which add category on latest uploaded weapon sprites.
+
 ### plistSplitter.py
 
 [A script](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/plistSplitter.py) which read each `.plist` files passed as parameters, look for the associated `.png` file, and split this one according to the plist.
