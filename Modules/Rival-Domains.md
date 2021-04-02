@@ -4,7 +4,8 @@
 
 ## Functions
 
-### RivalDomains(mapId)
+### RivalDomains()
+&emsp;**`RivalDomains(mapId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -22,7 +23,8 @@ python3 RD.py [mapId]...
 
 ## Internal functions
 
-### getDuplicateMap(mapId)
+### getDuplicateMap()
+&emsp;**`getDuplicateMap(mapId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -32,7 +34,8 @@ python3 RD.py [mapId]...
 
 ----
 
-### drawRDMapLayout(mapLayout)
+### drawRDMapLayout()
+&emsp;**`drawRDMapLayout(mapLayout)`**
 
 | Parameter | Type               |
 |-----------|--------------------|
@@ -42,7 +45,8 @@ python3 RD.py [mapId]...
 
 ----
 
-### RDMapLayout(mapId)
+### RDMapLayout()
+&emsp;**`RDMapLayout(mapId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -52,7 +56,8 @@ python3 RD.py [mapId]...
 
 ----
 
-### RDMapInfobox(StageEvent)
+### RDMapInfobox()
+&emsp;**`RDMapInfobox(StageEvent)`**
 
 | Parameter  | Type   |
 |------------|--------|

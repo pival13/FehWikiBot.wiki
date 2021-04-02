@@ -4,7 +4,8 @@
 
 ## Functions
 
-### parseMapId(mapId)
+### parseMapId()
+&emsp;**`parseMapId(mapId)`**
 
 | Parameters | Type   |
 |------------|--------|
@@ -12,7 +13,8 @@
 
 ----
 
-### parseTagUpdate(tag)
+### parseTagUpdate()
+&emsp;**`parseTagUpdate(tag)`**
 
 | Parameters | Type   |
 |------------|--------|
@@ -20,7 +22,8 @@
 
 ----
 
-### findEvents(tag)
+### findEvents()
+&emsp;**`findEvents(tag)`**
 
 | Parameters | Type   |
 |------------|--------|
@@ -29,10 +32,12 @@
 ----
 
 ### findUpcoming()
+&emsp;**`findUpcoming()`**
 
 ----
 
-### main(arg)
+### main()
+&emsp;**`main(arg)`**
 
 | Parameters | Type          |
 |------------|---------------|

@@ -10,7 +10,8 @@
 
 ## Functions
 
-### PawnsOfLoki(tag)
+### PawnsOfLoki()
+&emsp;**`PawnsOfLoki(tag)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -28,7 +29,8 @@ python3 PoL.py [update_tag]...
 
 ## Internal Function
 
-### PoLInfobox(data)
+### PoLInfobox()
+&emsp;**`PoLInfobox(data)`**
 
 | Parameter | Type                 |
 |-----------|----------------------|
@@ -38,7 +40,8 @@ python3 PoL.py [update_tag]...
 
 ----
 
-### PoLAvailability(data)
+### PoLAvailability()
+&emsp;**`PoLAvailability(data)`**
 
 | Parameter | Type                 |
 |-----------|----------------------|
@@ -48,7 +51,8 @@ python3 PoL.py [update_tag]...
 
 ----
 
-### PoLRewards(data)
+### PoLRewards()
+&emsp;**`PoLRewards(data)`**
 
 | Parameter | Type                 |
 |-----------|----------------------|

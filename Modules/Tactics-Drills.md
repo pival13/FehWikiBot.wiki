@@ -4,7 +4,8 @@
 
 ## Functions
 
-### TacticsDrills(mapId)
+### TacticsDrills()
+&emsp;**`TacticsDrills(mapId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -28,7 +29,8 @@ python3 TD.py [mapId]...
 
 ## Internal functions
 
-### TDMapInfobox(stage, field)
+### TDMapInfobox()
+&emsp;**`TDMapInfobox(stage, field)`**
 
 | Parameter | Type                     |
 |-----------|--------------------------|
@@ -39,7 +41,8 @@ python3 TD.py [mapId]...
 
 ----
 
-### TDText(mapId)
+### TDText()
+&emsp;**`TDText(mapId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -49,7 +52,8 @@ python3 TD.py [mapId]...
 
 ----
 
-### TDUnitData(SRPGMap, StageEvent)
+### TDUnitData()
+&emsp;**`TDUnitData(SRPGMap, StageEvent)`**
 
 | Parameter  | Type                   |
 |------------|------------------------|
@@ -60,7 +64,8 @@ python3 TD.py [mapId]...
 
 ----
 
-### Solution(field)
+### Solution()
+&emsp;**`Solution(field)`**
 
 | Parameter | Type                     |
 |-----------|--------------------------|

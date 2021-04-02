@@ -4,7 +4,8 @@
 
 ## Functions
 
-### GrandHeroBattle(mapId)
+### GrandHeroBattle()
+&emsp;**`GrandHeroBattle(mapId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -14,7 +15,8 @@
 
 ----
 
-### BoundHeroBattle(mapId)
+### BoundHeroBattle()
+&emsp;**`BoundHeroBattle(mapId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -24,7 +26,8 @@
 
 ----
 
-### LegendaryHeroBattle(mapId)
+### LegendaryHeroBattle()
+&emsp;**`LegendaryHeroBattle(mapId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -34,7 +37,8 @@
 
 ----
 
-### LimitedHeroBattle(mapId)
+### LimitedHeroBattle()
+&emsp;**`LimitedHeroBattle(mapId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -44,7 +48,8 @@
 
 ----
 
-### RevivalHeroBattle(mapId)
+### RevivalHeroBattle()
+&emsp;**`RevivalHeroBattle(mapId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -63,7 +68,8 @@ python3 HB.py [mapId]...
 
 ## Internal functions
 
-### getHeroWithName(name)
+### getHeroWithName()
+&emsp;**`getHeroWithName(name)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -73,7 +79,8 @@ python3 HB.py [mapId]...
 
 ----
 
-### getBHBHero(mapId)
+### getBHBHero()
+&emsp;**`getBHBHero(mapId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -83,7 +90,8 @@ python3 HB.py [mapId]...
 
 ----
 
-### HBMapInfobox(StageEvent, group, SRPGMap)
+### HBMapInfobox()
+&emsp;**`HBMapInfobox(StageEvent, group, SRPGMap)`**
 
 | Parameter  | Type   | Default |
 |------------|--------|---------|
@@ -95,7 +103,8 @@ python3 HB.py [mapId]...
 
 ----
 
-### HBUnitData(StageEvent, SRPGMap, hero)
+### HBUnitData()
+&emsp;**`HBUnitData(StageEvent, SRPGMap, hero)`**
 
 | Parameter  | Type   |
 |------------|--------|
@@ -107,7 +116,8 @@ python3 HB.py [mapId]...
 
 ----
 
-### LimitedHeroBattleTemplate(StageEvent)
+### LimitedHeroBattleTemplate()
+&emsp;**`LimitedHeroBattleTemplate(StageEvent)`**
 
 | Parameter  | Type |
 |------------|------|

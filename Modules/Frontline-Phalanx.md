@@ -4,7 +4,8 @@
 
 ## Functions
 
-### FrontlinePhalanx(tag)
+### FrontlinePhalanx()
+&emsp;**`FrontlinePhalanx(tag)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -22,7 +23,8 @@ python3 FP.py [update_tag]...
 
 ## Internal Function
 
-### FPInfobox(data, nb)
+### FPInfobox()
+&emsp;**`FPInfobox(data, nb)`**
 
 | Parameter | Type                 |
 |-----------|----------------------|
@@ -33,7 +35,8 @@ python3 FP.py [update_tag]...
 
 ----
 
-### FPRewards(data)
+### FPRewards()
+&emsp;**`FPRewards(data)`**
 
 | Parameter | Type                 |
 |-----------|----------------------|

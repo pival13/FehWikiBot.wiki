@@ -4,7 +4,8 @@
 
 ## Functions
 
-### SquadAssault(mapId)
+### SquadAssault()
+&emsp;**`SquadAssault(mapId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -14,7 +15,8 @@
 
 ----
 
-### ChainChallengeMap(mapId, StageEvent, index, notif)
+### ChainChallengeMap()
+&emsp;**`ChainChallengeMap(mapId, StageEvent, index, notif)`**
 
 | Parameter  | Type    | Default |
 |------------|---------|---------|
@@ -27,7 +29,8 @@
 
 ----
 
-### ChainChallengeGroup(groupId)
+### ChainChallengeGroup()
+&emsp;**`ChainChallengeGroup(groupId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -37,7 +40,8 @@
 
 ----
 
-### BlessedGarden(groupId)
+### BlessedGarden()
+&emsp;**`BlessedGarden(groupId)`**
 
 **Currently inexistant**
 
@@ -50,7 +54,8 @@ python3 DerivedMap.py [mapId | groupId]
 
 ## Internal functions
 
-### MapIdToDiff(mapId)
+### MapIdToDiff()
+&emsp;**`MapIdToDiff(mapId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -60,7 +65,8 @@ python3 DerivedMap.py [mapId | groupId]
 
 ----
 
-### getRequiredStage(mapId)
+### getRequiredStage()
+&emsp;**`getRequiredStage(mapId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -70,7 +76,8 @@ python3 DerivedMap.py [mapId | groupId]
 
 ----
 
-### BasedCC(StageEvent, index)
+### BasedCC()
+&emsp;**`BasedCC(StageEvent, index)`**
 
 | Parameter  | Type    |
 |------------|---------|
@@ -81,7 +88,8 @@ python3 DerivedMap.py [mapId | groupId]
 
 ----
 
-### getDerivedSettings(dMap, groupId, index)
+### getDerivedSettings()
+&emsp;**`getDerivedSettings(dMap, groupId, index)`**
 
 | Parameter | Type    |
 |-----------|---------|
@@ -93,7 +101,8 @@ python3 DerivedMap.py [mapId | groupId]
 
 ----
 
-### MapInfoboxCC(stage, index)
+### MapInfoboxCC()
+&emsp;**`MapInfoboxCC(stage, index)`**
 
 | Parameter | Type    |
 |-----------|---------|
@@ -104,7 +113,8 @@ python3 DerivedMap.py [mapId | groupId]
 
 ----
 
-### DerivedUnitData(derivedMap, i, newId)
+### DerivedUnitData()
+&emsp;**`DerivedUnitData(derivedMap, i, newId)`**
 
 | Parameter  | Type    |
 |------------|---------|
@@ -116,7 +126,8 @@ python3 DerivedMap.py [mapId | groupId]
 
 ----
 
-### UnitDataSA(maps)
+### UnitDataSA()
+&emsp;**`UnitDataSA(maps)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -126,7 +137,8 @@ python3 DerivedMap.py [mapId | groupId]
 
 ----
 
-### UnitDataCC(stage, index)
+### UnitDataCC()
+&emsp;**`UnitDataCC(stage, index)`**
 
 | Parameter | Type    |
 |-----------|---------|

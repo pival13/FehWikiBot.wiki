@@ -4,7 +4,8 @@
 
 ## Functions
 
-### StoryMap(mapId, StageScenario, index, notif)
+### StoryMap()
+&emsp;**`StoryMap(mapId, StageScenario, index, notif)`**
 
 | Parameter     | Type                     | Default |
 |---------------|--------------------------|---------|
@@ -17,7 +18,8 @@
 
 ----
 
-### ParalogueMap(mapId, StageScenario, index, notif)
+### ParalogueMap()
+&emsp;**`ParalogueMap(mapId, StageScenario, index, notif)`**
 
 | Parameter     | Type                     | Default |
 |---------------|--------------------------|---------|
@@ -30,7 +32,8 @@
 
 ----
 
-### StoryGroup(groupId)
+### StoryGroup()
+&emsp;**`StoryGroup(groupId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -40,7 +43,8 @@
 
 ----
 
-### ParalogueGroup(groupId)
+### ParalogueGroup()
+&emsp;**`ParalogueGroup(groupId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -59,7 +63,8 @@ python3 StoryParalogue.py [mapId | groupId]...
 
 ## Internal functions
 
-### StoryMapInfobox(stage, field, mapId, index)
+### StoryMapInfobox()
+&emsp;**`StoryMapInfobox(stage, field, mapId, index)`**
 
 | Parameter | Type                     |
 |-----------|--------------------------|
@@ -72,7 +77,8 @@ python3 StoryParalogue.py [mapId | groupId]...
 
 ----
 
-### StoryUnitData(SRPGMap, StageEvent, index)
+### StoryUnitData()
+&emsp;**`StoryUnitData(SRPGMap, StageEvent, index)`**
 
 | Parameter  | Type                     |
 |------------|--------------------------|

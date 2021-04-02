@@ -4,7 +4,8 @@
 
 ## Functions
 
-### HallOfForms(tag)
+### HallOfForms()
+&emsp;**`HallOfForms(tag)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -22,7 +23,8 @@ python3 HoF.py [update_tag]...
 
 ## Internal Function
 
-### HoFInfobox(data, nb)
+### HoFInfobox()
+&emsp;**`HoFInfobox(data, nb)`**
 
 | Parameter | Type                 |
 |-----------|----------------------|
@@ -33,7 +35,8 @@ python3 HoF.py [update_tag]...
 
 ----
 
-### HoFRewards(data)
+### HoFRewards()
+&emsp;**`HoFRewards(data)`**
 
 | Parameter | Type                 |
 |-----------|----------------------|

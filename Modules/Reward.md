@@ -14,7 +14,8 @@
 
 ## Functions
 
-### parseReward(rewards)
+### parseReward()
+&emsp;**`parseReward(rewards)`**
 
 | Parameter | Type |
 |-----------|------|

@@ -130,7 +130,8 @@ The password of the bot. This is **NOT** the user password, but the password of 
 
 ## Functions
 
-### cleanStr(string)
+### cleanStr()
+&emsp;**`cleanStr(string)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -140,7 +141,8 @@ The password of the bot. This is **NOT** the user password, but the password of 
 
 ----
 
-### timeDiff(time, diff)
+### timeDiff()
+&emsp;**`timeDiff(time, diff)`**
 
 | Parameter | Type    | Default |
 |-----------|---------|---------|
@@ -152,6 +154,7 @@ The password of the bot. This is **NOT** the user password, but the password of 
 ----
 
 ### fehBotLogin()
+&emsp;**`fehBotLogin()`**
 
 **Return:** [HTTP Session](https://requests.readthedocs.io/en/latest/api/#requests.Session)
 
@@ -159,7 +162,8 @@ An HTTP Session logged to the FeH Wiki's API as a bot.
 
 ----
 
-### readFehData(path, isFull)
+### readFehData()
+&emsp;**`readFehData(path, isFull)`**
 
 | Parameter | Type    | Default |
 |-----------|---------|---------|
@@ -170,7 +174,8 @@ An HTTP Session logged to the FeH Wiki's API as a bot.
 
 ----
 
-### fetchFehData(path, easySort)
+### fetchFehData()
+&emsp;**`fetchFehData(path, easySort)`**
 
 | Parameter | Type   | Default  |
 |-----------|--------|----------|
@@ -181,7 +186,8 @@ An HTTP Session logged to the FeH Wiki's API as a bot.
 
 ----
 
-### getName(id, complete)
+### getName()
+&emsp;**`getName(id, complete)`**
 
 | Parameter | Type    | Default |
 |-----------|---------|---------|
@@ -192,7 +198,8 @@ An HTTP Session logged to the FeH Wiki's API as a bot.
 
 ----
 
-### getBgm(mapId)
+### getBgm()
+&emsp;**`getBgm(mapId)`**
 
 | Parameter | Type    |
 |-----------|---------|
@@ -202,7 +209,8 @@ An HTTP Session logged to the FeH Wiki's API as a bot.
 
 ----
 
-### cargoQuery(tables, fields, where, join, group, order, limit)
+### cargoQuery()
+&emsp;**`cargoQuery(tables, fields, where, join, group, order, limit)`**
 
 | Parameter | Type            | Default          |
 |-----------|-----------------|------------------|
@@ -218,7 +226,8 @@ An HTTP Session logged to the FeH Wiki's API as a bot.
 
 ----
 
-### askFor(pattern, intro, ignoreCase)
+### askFor()
+&emsp;**`askFor(pattern, intro, ignoreCase)`**
 
 | Parameter  | Type    | Default |
 |------------|---------|---------|
@@ -230,7 +239,8 @@ An HTTP Session logged to the FeH Wiki's API as a bot.
 
 ----
 
-### askAgreed(intro, askYes, askNo, defaultTrue, defaultFalse, useTrueDefault)
+### askAgreed()
+&emsp;**`askAgreed(intro, askYes, askNo, defaultTrue, defaultFalse, useTrueDefault)`**
 
 | Parameter      | Type    | Default |
 |----------------|---------|---------|
@@ -245,13 +255,15 @@ An HTTP Session logged to the FeH Wiki's API as a bot.
 
 ----
 
-### getToken():
+### getToken()
+&emsp;**`getToken()`**:
 
 **Return:** String
 
 ----
 
 ### otherLanguages()
+&emsp;**`otherLanguages()`**
 
 **Return:** Dict (String, Dict (String, String))
 

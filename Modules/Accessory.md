@@ -4,17 +4,19 @@
 
 ## Functions
 
-### Accessory(sprite)
+### Accessory()
+&emsp;**`Accessory(sprite)`**
 
 | Parameter | Type   |
 |-----------|--------|
 | sprite    | String |
 
-**Return:** String
+**Return** String
 
 ----
 
-### AccessoryOf(tag_update)
+### AccessoryOf()
+&emsp;**`AccessoryOf(tag_update)`**
 
 | Parameter  | Type   |
 |------------|--------|
@@ -38,7 +40,8 @@ python3 Accessory.py [tag_update | sprite_name]...
 
 ## Internal functions
 
-### AccessoryInfobox(data)
+### AccessoryInfobox()
+&emsp;**`AccessoryInfobox(data)`**
 
 | Parameter | Type                 |
 |-----------|----------------------|
@@ -48,7 +51,8 @@ python3 Accessory.py [tag_update | sprite_name]...
 
 ----
 
-### AccessoryObtention(tagid)
+### AccessoryObtention()
+&emsp;**`AccessoryObtention(tagid)`**
 
 | Parameter | Type   |
 |-----------|--------|

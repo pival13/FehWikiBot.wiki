@@ -4,7 +4,8 @@
 
 ## Functions
 
-### TempestTrials(mapTagId)
+### TempestTrials()
+&emsp;**`TempestTrials(mapTagId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -28,7 +29,8 @@ python3 TT.py [mapId | tag_update]...
 
 ## Internal functions
 
-### getTTTag(mapId)
+### getTTTag()
+&emsp;**`getTTTag(mapId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -38,7 +40,8 @@ python3 TT.py [mapId | tag_update]...
 
 ----
 
-### TTInfobox(StageEvent)
+### TTInfobox()
+&emsp;**`TTInfobox(StageEvent)`**
 
 | Parameter  | Type                     |
 |------------|--------------------------|
@@ -48,7 +51,8 @@ python3 TT.py [mapId | tag_update]...
 
 ----
 
-### TTMapInfobox(StageEvent, SRPGMap)
+### TTMapInfobox()
+&emsp;**`TTMapInfobox(StageEvent, SRPGMap)`**
 
 | Parameter  | Type                     |
 |------------|--------------------------|
@@ -59,7 +63,8 @@ python3 TT.py [mapId | tag_update]...
 
 ----
 
-### TTRewards(StageEvent)
+### TTRewards()
+&emsp;**`TTRewards(StageEvent)`**
 
 | Parameter  | Type                     |
 |------------|--------------------------|
@@ -69,7 +74,8 @@ python3 TT.py [mapId | tag_update]...
 
 ----
 
-### TTUnitData(SRPGMaps, startTime)
+### TTUnitData()
+&emsp;**`TTUnitData(SRPGMaps, startTime)`**
 
 | Parameter | Type                      |
 |-----------|---------------------------|
@@ -80,7 +86,8 @@ python3 TT.py [mapId | tag_update]...
 
 ----
 
-### TTContent(StageEvent)
+### TTContent()
+&emsp;**`TTContent(StageEvent)`**
 
 | Parameter  | Type                     |
 |------------|--------------------------|

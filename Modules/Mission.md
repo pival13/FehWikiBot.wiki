@@ -4,7 +4,8 @@
 
 ## Functions
 
-### Mission(minTime, maxTime)
+### Mission()
+&emsp;**`Mission(minTime, maxTime)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -15,7 +16,8 @@
 
 ----
 
-### MissionsOf(update)
+### MissionsOf()
+&emsp;**`MissionsOf(update)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -46,7 +48,8 @@ python3 Mission.py [start [end]]
 ```
 
 ## Internal functions
-### groupQuestJsonToStr(groups)
+### groupQuestJsonToStr()
+&emsp;**`groupQuestJsonToStr(groups)`**
 
 | Parameter | Type |
 |-----------|------|
@@ -56,7 +59,8 @@ python3 Mission.py [start [end]]
 
 ----
 
-### parseSortValue(quests)
+### parseSortValue()
+&emsp;**`parseSortValue(quests)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -66,7 +70,8 @@ python3 Mission.py [start [end]]
 
 ----
 
-### parseStage(quest, startTime)
+### parseStage()
+&emsp;**`parseStage(quest, startTime)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -77,7 +82,8 @@ python3 Mission.py [start [end]]
 
 ----
 
-### parseQuests(questDiffs, startTime)
+### parseQuests()
+&emsp;**`parseQuests(questDiffs, startTime)`**
 
 | Parameter  | Type   |
 |------------|--------|
@@ -88,7 +94,8 @@ python3 Mission.py [start [end]]
 
 ----
 
-### parseQuestGroup(missions)
+### parseQuestGroup()
+&emsp;**`parseQuestGroup(missions)`**
 
 | Parameter | Type |
 |-----------|------|

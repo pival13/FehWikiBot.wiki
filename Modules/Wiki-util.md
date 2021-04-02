@@ -4,7 +4,8 @@
 
 ## Functions
 
-### waitSec(time)
+### waitSec()
+&emsp;**`waitSec(time)`**
 
 | Parameter | Type    |
 |-----------|---------|
@@ -14,7 +15,8 @@
 
 ----
 
-### getPages(nameLike)
+### getPages()
+&emsp;**`getPages(nameLike)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -24,7 +26,8 @@
 
 ----
 
-### getPagesWith(content)
+### getPagesWith()
+&emsp;**`getPagesWith(content)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -34,7 +37,8 @@
 
 ----
 
-### getPageContent(pages)
+### getPageContent()
+&emsp;**`getPageContent(pages)`**
 
 | Parameter | Type          |
 |-----------|---------------|
@@ -44,7 +48,8 @@
 
 ----
 
-### getPageRevision(page, revision)
+### getPageRevision()
+&emsp;**`getPageRevision(page, revision)`**
 
 | Parameter | Type    |
 |-----------|---------|
@@ -55,7 +60,8 @@
 
 ----
 
-### _exportPage(name, content, summary, minor, create, attempt)
+### _exportPage()
+&emsp;**`_exportPage(name, content, summary, minor, create, attempt)`**
 
 | Parameter | Type    | Default |
 |-----------|---------|---------|
@@ -70,7 +76,8 @@
 
 ----
 
-### exportPage(name, content, summary, minor, create)
+### exportPage()
+&emsp;**`exportPage(name, content, summary, minor, create)`**
 
 | Parameter | Type    | Default |
 |-----------|---------|---------|
@@ -84,7 +91,8 @@
 
 ----
 
-### exportSeveralPages(group, summary, minor, create)
+### exportSeveralPages()
+&emsp;**`exportSeveralPages(group, summary, minor, create)`**
 
 | Parameter | Type                  | Default |
 |-----------|-----------------------|---------|
@@ -97,7 +105,8 @@
 
 ----
 
-### deleteToRedirect(pageToDelete, redirectionTarget)
+### deleteToRedirect()
+&emsp;**`deleteToRedirect(pageToDelete, redirectionTarget)`**
 
 | Parameter         | Type   |
 |-------------------|--------|

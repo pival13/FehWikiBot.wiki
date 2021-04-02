@@ -10,7 +10,8 @@
 
 ## Functions
 
-### readPersonalJson(file)
+### readPersonalJson()
+&emsp;**`readPersonalJson(file)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -20,7 +21,8 @@
 
 ----
 
-### EventMap(mapId, kindUnitWeapon, event, notif)
+### EventMap()
+&emsp;**`EventMap(mapId, kindUnitWeapon, event, notif)`**
 
 | Parameter      | Type   | Default |
 |----------------|--------|---------|
@@ -33,7 +35,8 @@
 
 ----
 
-### EventGroup(mapId1, mapId2)
+### EventGroup()
+&emsp;**`EventGroup(mapId1, mapId2)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -44,7 +47,8 @@
 
 ----
 
-### exportEventMap(mapId1, mapId2)
+### exportEventMap()
+&emsp;**`exportEventMap(mapId1, mapId2)`**
 
 | Parameter | Type   | Default |
 |-----------|--------|---------|
@@ -83,7 +87,8 @@ python3 EventMap.py myEvent.json | python3 EventMap.py V0331 V343
 
 ## Internal functions
 
-### getDefaultWeapon(unit: dict, diff: int, level: int)
+### getDefaultWeapon()
+&emsp;**`getDefaultWeapon(unit: dict, diff: int, level: int)`**
 
 | Parameter | Type    |
 |-----------|---------|
@@ -95,7 +100,8 @@ python3 EventMap.py myEvent.json | python3 EventMap.py V0331 V343
 
 ----
 
-### EventMapInfobox(StageEvent: dict, group: str)
+### EventMapInfobox()
+&emsp;**`EventMapInfobox(StageEvent: dict, group: str)`**
 
 | Parameter  | Type                  |
 |------------|-----------------------|
@@ -106,7 +112,8 @@ python3 EventMap.py myEvent.json | python3 EventMap.py V0331 V343
 
 ----
 
-### EventUnitData(StageEvent: dict, weaponKind):   
+### EventUnitData()
+&emsp;**`EventUnitData(StageEvent: dict, weaponKind)`**:   
 
 | Parameter  | Type                  |
 |------------|-----------------------|

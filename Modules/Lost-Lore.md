@@ -4,7 +4,8 @@
 
 ## Functions
 
-### LostLore(tag)
+### LostLore()
+&emsp;**`LostLore(tag)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -30,7 +31,8 @@ python3 LL.py [update_tag]...
 
 ## Internal function
 
-### LLInfobox(data, strikes)
+### LLInfobox()
+&emsp;**`LLInfobox(data, strikes)`**
 
 | Parameter | Type                               |
 |-----------|------------------------------------|
@@ -41,7 +43,8 @@ python3 LL.py [update_tag]...
 
 ----
 
-### LLRewards(data)
+### LLRewards()
+&emsp;**`LLRewards(data)`**
 
 | Parameter | Type            |
 |-----------|-----------------|
@@ -51,7 +54,8 @@ python3 LL.py [update_tag]...
 
 ----
 
-### LLSaga(data, tag)
+### LLSaga()
+&emsp;**`LLSaga(data, tag)`**
 
 | Parameter | Type            |
 |-----------|-----------------|
@@ -62,7 +66,8 @@ python3 LL.py [update_tag]...
 
 ----
 
-### LLLocation(data)
+### LLLocation()
+&emsp;**`LLLocation(data)`**
 
 | Parameter | Type            |
 |-----------|-----------------|
@@ -72,7 +77,8 @@ python3 LL.py [update_tag]...
 
 ----
 
-### LLUnit(data, strikes)
+### LLUnit()
+&emsp;**`LLUnit(data, strikes)`**
 
 | Parameter | Type                               |
 |-----------|------------------------------------|

@@ -4,7 +4,8 @@
 
 ## Functions
 
-### HeroicOrdeals(mapId)
+### HeroicOrdeals()
+&emsp;**`HeroicOrdeals(mapId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -28,7 +29,8 @@ python3 HO.py [mapId]...
 
 ## Internal functions
 
-### getHeroJson(heroId)
+### getHeroJson()
+&emsp;**`getHeroJson(heroId)`**
 
 | Parameter | Type    |
 |-----------|---------|

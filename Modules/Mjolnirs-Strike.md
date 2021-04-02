@@ -4,7 +4,8 @@
 
 ## Functions
 
-### MjolnirsStrike(tag)
+### MjolnirsStrike()
+&emsp;**`MjolnirsStrike(tag)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -30,7 +31,8 @@ python3 MSResult.py [MS_number]...
 
 ## Internal Function
 
-### MSInfobox(data, nb)
+### MSInfobox()
+&emsp;**`MSInfobox(data, nb)`**
 
 | Parameter | Type               |
 |-----------|--------------------|
@@ -41,7 +43,8 @@ python3 MSResult.py [MS_number]...
 
 ----
 
-### MSAvailability(data, nb, isStart)
+### MSAvailability()
+&emsp;**`MSAvailability(data, nb, isStart)`**
 
 | Parameter | Type               |
 |-----------|--------------------|
@@ -53,7 +56,8 @@ python3 MSResult.py [MS_number]...
 
 ----
 
-### MSRewards(data)
+### MSRewards()
+&emsp;**`MSRewards(data)`**
 
 | Parameter | Type               |
 |-----------|--------------------|

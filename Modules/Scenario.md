@@ -10,7 +10,8 @@
 
 ## Functions
 
-### Conversation(mapId, tag)
+### Conversation()
+&emsp;**`Conversation(mapId, tag)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -21,7 +22,8 @@
 
 ----
 
-### StoryNavBar(mapId, prev, next)
+### StoryNavBar()
+&emsp;**`StoryNavBar(mapId, prev, next)`**
 
 | Parameter | Type   | Default |
 |-----------|--------|---------|
@@ -33,7 +35,8 @@
 
 ----
 
-### Story(mapId)
+### Story()
+&emsp;**`Story(mapId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -51,7 +54,8 @@ python3 scenario.py mapId
 
 ## Internal functions
 
-### parseScenario(s, lang)
+### parseScenario()
+&emsp;**`parseScenario(s, lang)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -62,7 +66,8 @@ python3 scenario.py mapId
 
 ----
 
-### parseStructure(obj, lang)
+### parseStructure()
+&emsp;**`parseStructure(obj, lang)`**
 
 | Parameter | Type               |
 |-----------|--------------------|

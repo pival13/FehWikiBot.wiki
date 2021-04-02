@@ -4,7 +4,8 @@
 
 ## Functions
 
-### ForgingBonds(tagId)
+### ForgingBonds()
+&emsp;**`ForgingBonds(tagId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -14,7 +15,8 @@
 
 ----
 
-### exportForgingBonds(tagId)
+### exportForgingBonds()
+&emsp;**`exportForgingBonds(tagId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -38,7 +40,8 @@ python3 FB.py [tag_update]...
 
 ## Internal Function
 
-### FBInfobox(data)
+### FBInfobox()
+&emsp;**`FBInfobox(data)`**
 
 | Parameter | Type                |
 |-----------|---------------------|
@@ -48,7 +51,8 @@ python3 FB.py [tag_update]...
 
 ----
 
-### FBRewards(data)
+### FBRewards()
+&emsp;**`FBRewards(data)`**
 
 | Parameter | Type                |
 |-----------|---------------------|
@@ -58,7 +62,8 @@ python3 FB.py [tag_update]...
 
 ----
 
-### FBConversation(data)
+### FBConversation()
+&emsp;**`FBConversation(data)`**
 
 | Parameter | Type                |
 |-----------|---------------------|
@@ -68,7 +73,8 @@ python3 FB.py [tag_update]...
 
 ----
 
-### ForgingBondsOriginal(data)
+### ForgingBondsOriginal()
+&emsp;**`ForgingBondsOriginal(data)`**
 
 | Parameter | Type                |
 |-----------|---------------------|
@@ -78,7 +84,8 @@ python3 FB.py [tag_update]...
 
 ----
 
-### ForgingBondsRevival(data)
+### ForgingBondsRevival()
+&emsp;**`ForgingBondsRevival(data)`**
 
 | Parameter | Type                |
 |-----------|---------------------|

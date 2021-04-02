@@ -14,7 +14,8 @@
 
 ## Functions
 
-### redirect(name, redirect)
+### redirect()
+&emsp;**`redirect(name, redirect)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -25,7 +26,8 @@
 
 ----
 
-### main(start)
+### main()
+&emsp;**`main(start)`**
 
 | Parameter | Type   | Default |
 |-----------|--------|---------|
@@ -44,7 +46,8 @@ python3 redirect.py [time]
 
 ## Internal functions
 
-### getWeaponName(sprite)
+### getWeaponName()
+&emsp;**`getWeaponName(sprite)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -54,7 +57,8 @@ python3 redirect.py [time]
 
 ----
 
-### getAccessoryName(sprite)
+### getAccessoryName()
+&emsp;**`getAccessoryName(sprite)`**
 
 | Parameter | Type   |
 |-----------|--------|

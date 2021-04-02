@@ -14,7 +14,8 @@
 
 ## Functions
 
-### MapImage(field, simpleMap, useDebris, units)
+### MapImage()
+&emsp;**`MapImage(field, simpleMap, useDebris, units)`**
 
 | Parameter | Type    | Default |
 |-----------|---------|---------|
@@ -27,7 +28,8 @@
 
 ----
 
-### MapInfobox(obj, restricted)
+### MapInfobox()
+&emsp;**`MapInfobox(obj, restricted)`**
 
 | Parameter  | Type               | Default |
 |------------|--------------------|---------|
@@ -38,7 +40,8 @@
 
 ----
 
-### Availability(avail, notification, type)
+### Availability()
+&emsp;**`Availability(avail, notification, type)`**
 
 | Parameter    | Type   | Default |
 |--------------|--------|---------|
@@ -50,7 +53,8 @@
 
 ----
 
-### MapAvailability(avail, notification, type)
+### MapAvailability()
+&emsp;**`MapAvailability(avail, notification, type)`**
 
 | Parameter    | Type   | Default |
 |--------------|--------|---------|
@@ -62,7 +66,8 @@
 
 ----
 
-### UnitData(SRPGMap)
+### UnitData()
+&emsp;**`UnitData(SRPGMap)`**
 
 | Parameter | Type |
 |-----------|------|
@@ -72,7 +77,8 @@
 
 ----
 
-### InOtherLanguage(ids, mapName, reorder)
+### InOtherLanguage()
+&emsp;**`InOtherLanguage(ids, mapName, reorder)`**
 
 | Parameter | Type                   | Default |
 |-----------|------------------------|---------|
@@ -127,7 +133,8 @@ python3 mapUtil.py tag1 [tag2]
 
 ## Internal functions
 
-### needBackdrop(mapId)
+### needBackdrop()
+&emsp;**`needBackdrop(mapId)`**
 
 | Parameter | Type   |
 |-----------|--------|
@@ -137,7 +144,8 @@ python3 mapUtil.py tag1 [tag2]
 
 ----
 
-### containDebris(terrain)
+### containDebris()
+&emsp;**`containDebris(terrain)`**
 
 | Parameter | Type                  |
 |-----------|-----------------------|
@@ -147,7 +155,8 @@ python3 mapUtil.py tag1 [tag2]
 
 ----
 
-### mapTerrain(terrain, wallStyle, x, y, useDebris)
+### mapTerrain()
+&emsp;**`mapTerrain(terrain, wallStyle, x, y, useDebris)`**
 
 | Parameter | Type                  |
 |-----------|-----------------------|
