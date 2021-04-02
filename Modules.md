@@ -1,7 +1,7 @@
 
 [[_TOC_]]
 
-## Personal data
+## PersonalData.py
 
 A module that is necessary but not provided, as they required personal information specific to each. It is use to get informations such as the location of the Fire Emblem Heroes files, or the user who will be use to perform posts.
 
