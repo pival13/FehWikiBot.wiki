@@ -300,13 +300,13 @@ Otherwise, return the user response.
 ----
 
 ### askAgreed()
-&emsp;**`askAgreed(intro, askYes, askNo, defaultTrue, defaultFalse, useTrueDefault)`**
+&emsp;**`askAgreed(intro, askTrue, askFalse, defaultTrue, defaultFalse, useTrueDefault)`**
 
 | Parameter      | Type    | Default |
 |----------------|---------|---------|
 | intro          | String  |         |
-| askYes         | String  | None    |
-| askNo          | String  | None    |
+| askTrue        | String  | None    |
+| askFalse       | String  | None    |
 | defaultTrue    | *       | None    |
 | defaultFalse   | *       | None    |
 | useTrueDefault | Boolean | True    |
@@ -316,11 +316,11 @@ Otherwise, return the user response.
 Print `intro` on the standard error output, then pause the program and wait for a user response.
 
  - If the user does not respond (press only Enter), return `defaultTrue` or `defaultFalse` depending on `useTrueDefault`.
- - If the user response `Yes` or `y`
-   - If `askYes` is not null, call [`askFor`](#askfor) with it as intro, and return the value.
+ - If the user respond `Yes` or `y`
+   - If `askTrue` is not null, call [`askFor`](#askfor) with it as intro, and return the value.
    - Otherwise return `defaultTrue`.
- - If the user response `No` or `n`
-   - If `askNo` is not null, call `askFor` with it as intro, and return the value.
+ - If the user respond `No` or `n`
+   - If `askFalse` is not null, call `askFor` with it as intro, and return the value.
    - Otherwise return `defaultFalse`.
  - Otherwise, return the user answer.
 

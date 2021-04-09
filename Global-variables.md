@@ -40,9 +40,9 @@ An automatically defined list of refined weapon's tag.
 
 ## [`redirect.py`](/Modules/Redirect#Globals)
 ### `SKILL_DATA`
-An automatically defined object, holding all skill object indexed by their tag. `mapUtil.WEAPONS` is a smaller part of this.
+An automatically defined list, holding all skill object.
 ### `ACCESSORY_DATA`
-An automatically defined object, holding all accessories object indexed by their tag.
+An automatically defined object, holding all accessories object indexed by their sprite.
 
 ## [`EventMap.py`](/Modules/Event-Map#Globals)
 ### `UNITS`

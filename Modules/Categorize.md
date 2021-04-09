@@ -4,6 +4,10 @@
 
 ## \_\_main\_\_
 
+```py
+python3 categorize.py
+```
+
 ## Internal globals
 
 ### lastWeaponID
@@ -13,7 +17,7 @@
 ## Internal functions
 
 ### categorizeWeapon()
-&emsp;**`categorizeWeapon(name, content, wepType, exclusive, openCloseTome)`**
+&emsp;**`categorizeWeapon(name, content, wepType, exclusive)`**
 
 | Parameters    | Type    | Default |
 |---------------|---------|---------|
@@ -21,11 +25,14 @@
 | content       | String  |         |
 | wepType       | Integer |         |
 | exclusive     | Boolean |         |
-| openCloseTome | Boolean | True    |
+
+**Return:** —
 
 ----
 
 ### categorizeWeapons()
 &emsp;**`categorizeWeapons()`**
+
+**Return:** —
 
 ----
