@@ -23,6 +23,7 @@
   - [EventMap.py](/Modules/Event-maps)
 - Events
   - VG.py (Voting Gauntlet)
+    - [VGResult.py](/Modules/Voting-Gauntlet#vgresultpy)
   - [TT.py](/Modules/Tempest-Trials) (Tempest Trials)
   - TB.py (Tap Battle)
   - GC.py (Grand Conquests)
@@ -31,7 +32,7 @@
   - [LL.py](/Modules/Lost-Lore) (Lost Lore)
   - [HoF.py](/Modules/Hall-of-Forms) (Hall of Forms)
   - [MS.py](/Modules/Mjolnirs-Strike) (Mjölnir's Strike)
-    - [MSResult.py](/Modules/Mjolnirs-Strike#main)
+    - [MSResult.py](/Modules/Mjolnirs-Strike#msresultpy)
   - [FP.py](/Modules/Frontline-Phalanx) (Frontline Phalanx)
   - [PoL.py](/Modules/Pawns-of-Loki) (Pawns of Loki)
 - Others

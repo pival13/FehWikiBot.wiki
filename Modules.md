@@ -117,6 +117,10 @@ Define functions to create [Event](https://feheroes.fandom.com/wiki/Event_maps) 
 
 ## Events
 
+### [VGResult.py](/Modules/Voting-Gauntlet#vgresultpy)
+
+Add scores to existing [Voting Gauntlet](https://feheroes.fandom.com/wiki/Voting_Gauntlet) event pages.
+
 ### [TT.py](/Modules/Tempest-Trials)
 
 Define functions to create [Tempest Trials](https://feheroes.fandom.com/wiki/Tempest_Trials) event pages and its different sections.
