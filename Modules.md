@@ -158,3 +158,7 @@ Define functions to create [Accessory](https://feheroes.fandom.com/wiki/Accessor
 ### [Mission.py](/Modules/Mission)
 
 Define functions to create [Quests objects](https://feheroes.fandom.com/wiki/Module:Quest#defineQuest), which are use to generate [Quests](https://feheroes.fandom.com/wiki/Quests_and_Missions) on the wiki.
+
+### [Resplendent.py](/Modules/Resplendent)
+
+Define functions to update Heroes and Heroes' Quotes pages with informations about their [Resplendent](https://feheroes.fandom.com/wiki/Resplendent_Heroes) version.

@@ -39,6 +39,7 @@
   - [map.py](/Modules/Map)
   - [Accessory.py](/Modules/Accessory)
   - [Mission.py](/Modules/Mission)
+  - [Resplendent.py](/Modules/Resplendent)
   - [redirect.py](/Modules/Redirect)
   - [categorize.py](/Modules/Categorize)
   - [plistSplitter.py](/Tools-modules#plistsplitterpy)
