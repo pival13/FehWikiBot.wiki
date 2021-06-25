@@ -53,3 +53,18 @@ python3 plistSplitter.py [file [...]]
 ```
 
 For each `.plist` files passed as parameters, look for the associated `.png`, and split it according to the plist. Save each files on the directory `../Cropped/`.
+
+----
+
+## wepMgSplitter.py
+[wepMgSplitter.py](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/wepMgSplitter.py) is a file that only holds a main.
+
+----
+
+### \_\_main\_\_
+
+```bash
+python3 wepMgSplitter.py [wep_mgXXX.png [...]]
+```
+
+For each images passed as parameters split it according to 56x64 and 128x64+48+0. Save each files on the directory `../Cropped/` by appending `_1` and `_2` to the files.

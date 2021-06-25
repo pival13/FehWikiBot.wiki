@@ -28,7 +28,7 @@
   - TB.py (Tap Battle)
   - GC.py (Grand Conquests)
   - [FB.py](/Modules/Forging-Bonds) (Forging Bonds)
-  - RS.py (Røkkr Sieges)
+  - [RS.py](/Modules/Rokkr-Sieges) (Røkkr Sieges)
   - [LL.py](/Modules/Lost-Lore) (Lost Lore)
   - [HoF.py](/Modules/Hall-of-Forms) (Hall of Forms)
   - [MS.py](/Modules/Mjolnirs-Strike) (Mjölnir's Strike)
@@ -43,6 +43,7 @@
   - [redirect.py](/Modules/Redirect)
   - [categorize.py](/Modules/Categorize)
   - [plistSplitter.py](/Tools-modules#plistsplitterpy)
+  - [wepMgSplitter.py](/Tools-modules#wepmgsplitterpy)
 
 ### [Reverse-Engineer](/Reverse/home)
 

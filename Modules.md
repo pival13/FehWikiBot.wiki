@@ -60,6 +60,16 @@ Save each files on the directory `../Cropped/`, and fail when it cannot save fil
 python3 plistSplitter.py [plist [...]]
 ```
 
+### wepMgSplitter.py
+
+[A script](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/wepMgSplitter.py) which split each images passed as parameter into two image (56x64 and 128x64+48+0) corresponding to the part of tome sprites.
+
+Save each files on the directory `../Cropped/`, and fail in case of error.
+
+```bash
+python3 wepMgSplitter.py [wep_mgXXX.webp [...]]
+```
+
 ## Utils
 
 ### [util.py](/Modules/Util)
@@ -128,6 +138,10 @@ Define functions to create [Tempest Trials](https://feheroes.fandom.com/wiki/Tem
 ### [FB.py](/Modules/Forging-Bonds)
 
 Define functions to create [Forging Bonds](https://feheroes.fandom.com/wiki/Forging_Bonds) event pages, and add a revival to an existing one.
+
+### [RS.py](/Modules/Rokr-Sieges)
+
+Define functions to create [Røkkr Sieges](https://feheroes.fandom.com/wiki/Røkkr_Sieges) event pages. Some informations are still missing and need to be completed.
 
 ### [LL.py](/Modules/Lost-Lore)
 

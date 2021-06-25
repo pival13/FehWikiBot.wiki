@@ -40,9 +40,9 @@
 ### getPageContent()
 &emsp;**`getPageContent(pages)`**
 
-| Parameter | Type          |
-|-----------|---------------|
-| pages     | List (String) |
+| Parameter | Type                    |
+|-----------|-------------------------|
+| pages     | List (String) OR String |
 
 **Return:** Dict (String, String)
 
