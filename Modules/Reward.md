@@ -1,6 +1,4 @@
-[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/reward.py) whose only purpose is to parse a reward object.
-
-[[_TOC_]]
+[A module](https://github.com/pival13/FehWikiBot/wiki/reward.py) whose only purpose is to parse a reward object.
 
 ## Globals
 

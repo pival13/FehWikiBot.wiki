@@ -1,6 +1,4 @@
-[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/Accessory.py) use to create [Accessory](https://feheroes.fandom.com/wiki/Accessories) pages.
-
-[[_TOC_]]
+[A module](https://github.com/pival13/FehWikiBot/wiki/Accessory.py) use to create [Accessory](https://feheroes.fandom.com/wiki/Accessories) pages.
 
 ## Functions
 

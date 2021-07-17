@@ -1,6 +1,6 @@
 This repository holds several python3 files used to create and update various page of the [Fire Emblem Heroes' Fandom Wiki](https://feheroes.gamepedia.com/Main_Page). Here will be describe the use of each files, describing each functions, global variables and their main's roles.
 
-If you want more information about the installation, read the [readme](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/README.md) instead.
+If you want more information about the installation, read the [readme](https://github.com/pival13/FehWikiBot/wiki/README.md) instead.
 It will be assume you have all necessary dependencies on the next steps.
 
 ## Premise
@@ -11,9 +11,9 @@ When you see something on format `{{name|...}}`, that mean a template entitled `
 When you see something on format `{{#invoke:name|...}}`, that mean a module entitled `name` is called. If you want to know more about it, you can see it at the page `Module:name` on the wiki.
 
 ## Topics
-- [Modules](/Modules)
-- [Mains](/Mains)
-- [Globals](/Global-variables)
-- [Functions](/Functions)
+- [Modules](Modules)
+- [Mains](Mains)
+- [Globals](Global-variables)
+- [Functions](Functions)
 
 ## Reverse Engineering

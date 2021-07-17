@@ -1,6 +1,4 @@
-[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/HB.py) use to create [Grand](https://feheroes.fandom.com/wiki/Grand_Hero_Battle_maps), [Bound](https://feheroes.fandom.com/wiki/Bound_Hero_Battle_maps), [Legendary](https://feheroes.fandom.com/wiki/Legendary_Hero_Battle_maps) and [Mythic](https://feheroes.fandom.com/wiki/Mythic_Hero_Battle_maps) Hero Battle map pages. Can be use to add a new revival or a [Limited](https://feheroes.fandom.com/wiki/Limited_Hero_Battle_maps) version as well.
-
-[[_TOC_]]
+[A module](https://github.com/pival13/FehWikiBot/wiki/HB.py) use to create [Grand](https://feheroes.fandom.com/wiki/Grand_Hero_Battle_maps), [Bound](https://feheroes.fandom.com/wiki/Bound_Hero_Battle_maps), [Legendary](https://feheroes.fandom.com/wiki/Legendary_Hero_Battle_maps) and [Mythic](https://feheroes.fandom.com/wiki/Mythic_Hero_Battle_maps) Hero Battle map pages. Can be use to add a new revival or a [Limited](https://feheroes.fandom.com/wiki/Limited_Hero_Battle_maps) version as well.
 
 ## Functions
 

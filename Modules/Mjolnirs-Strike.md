@@ -1,6 +1,4 @@
-[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/MS.py) use to create [Mjölnir's Strike](https://feheroes.fandom.com/wiki/Mjölnir%27s_Strike) event pages.
-
-[[_TOC_]]
+[A module](https://github.com/pival13/FehWikiBot/wiki/MS.py) use to create [Mjölnir's Strike](https://feheroes.fandom.com/wiki/Mjölnir%27s_Strike) event pages.
 
 ## Functions
 
@@ -23,7 +21,7 @@ python3 MS.py
 
 ### MSResult.py
 
-[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/MSResult.py) use to update result on existing Mjölnir's Strike pages.
+[A module](https://github.com/pival13/FehWikiBot/wiki/MSResult.py) use to update result on existing Mjölnir's Strike pages.
 
 ```bash
 python3 MSResult.py [MS_number]...

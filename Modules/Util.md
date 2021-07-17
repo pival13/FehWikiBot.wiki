@@ -1,6 +1,4 @@
-[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/util.py) holding several functions and variables used on most of the other modules.
-
-[[_TOC_]]
+[A module](https://github.com/pival13/FehWikiBot/wiki/util.py) holding several functions and variables used on most of the other modules.
 
 ## Globals
 
@@ -66,7 +64,7 @@ Indexed by the map tag (usually a letter and four digits).
 
 ### SOUNDS
 
-**Type:** Dict (String, [Sound](/Reverse/Modules/RevSound#) object)
+**Type:** Dict (String, [Sound](Reverse/Modules/RevSound#) object)
 
 A dictionnary holding every sounds used by the game (Background music, sound effect, voice lines).
 
@@ -78,7 +76,7 @@ Indexed by their internal tag.
 
 The endpoint of the Fire Emblem Heroes' Wiki's API.
 
-## [PersonalData](/Modules#personaldatapy)'s globals
+## [PersonalData](Modules#personaldatapy)'s globals
 
 Variables extracted from module `PersonalData`, which are also made accessible here.
 
@@ -249,7 +247,7 @@ Example:
 
 Return the list of background musics play for a given stage. `mapId` use to be a letter followed by four digits.
 
-The background musics are retrieve from json files which are not present on [`feh-assets-json`](https://github.com/HertzDevil/feh-assets-json/) by default. You have to add them yourself, using [`RevBGM`](/Reverse/Modules/ResSound#) to create these files. More information [here](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/README.md#json-objects).
+The background musics are retrieve from json files which are not present on [`feh-assets-json`](https://github.com/HertzDevil/feh-assets-json/) by default. You have to add them yourself, using [`RevBGM`](Reverse/Modules/ResSound#) to create these files. More information [here](https://github.com/pival13/FehWikiBot/wiki/README.md#json-objects).
 
 ----
 
@@ -338,7 +336,7 @@ Call the API to retrieve a CSRF token, which is necessary in order to perform PO
 ### otherLanguages()
 &emsp;**`otherLanguages()`**
 
-**Return:** Dict (String, [Language](/Modules/Map-util#language-object) object)
+**Return:** Dict (String, [Language](Modules/Map-util#language-object) object)
 
 Return a dictionnary holding every string used by the game, except unit's lines and scenarios.
 

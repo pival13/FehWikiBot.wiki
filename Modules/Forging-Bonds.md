@@ -1,6 +1,4 @@
-[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/FB.py) use to create [Forging Bonds](https://feheroes.fandom.com/wiki/Forging_Bonds) event pages.
-
-[[_TOC_]]
+[A module](https://github.com/pival13/FehWikiBot/wiki/FB.py) use to create [Forging Bonds](https://feheroes.fandom.com/wiki/Forging_Bonds) event pages.
 
 ## Functions
 

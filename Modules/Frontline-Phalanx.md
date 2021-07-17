@@ -1,6 +1,4 @@
-[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/FP.py) use to create [Frontline Phalanx](https://feheroes.fandom.com/wiki/Frontline_Phalanx) event pages.
-
-[[_TOC_]]
+[A module](https://github.com/pival13/FehWikiBot/wiki/FP.py) use to create [Frontline Phalanx](https://feheroes.fandom.com/wiki/Frontline_Phalanx) event pages.
 
 ## Functions
 

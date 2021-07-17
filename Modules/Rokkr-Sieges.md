@@ -1,6 +1,4 @@
-[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/RS.py) use to create [Røkkr Sieges](https://feheroes.fandom.com/wiki/Røkkr_Sieges) event pages.
-
-[[_TOC_]]
+[A module](https://github.com/pival13/FehWikiBot/wiki/RS.py) use to create [Røkkr Sieges](https://feheroes.fandom.com/wiki/Røkkr_Sieges) event pages.
 
 ## Functions
 

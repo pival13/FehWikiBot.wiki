@@ -1,6 +1,4 @@
-[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/mapUtil.py) holding several useful functions for generation of map and event pages.
-
-[[_TOC_]]
+[A module](https://github.com/pival13/FehWikiBot/wiki/mapUtil.py) holding several useful functions for generation of map and event pages.
 
 ## Globals
 

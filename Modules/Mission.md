@@ -1,6 +1,4 @@
-[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/Mission.py) use to create quests objects, usable with [Module:Quests](https://feheroes.fandom.com/wiki/Module:Quest).
-
-[[_TOC_]]
+[A module](https://github.com/pival13/FehWikiBot/wiki/Mission.py) use to create quests objects, usable with [Module:Quests](https://feheroes.fandom.com/wiki/Module:Quest).
 
 ## Functions
 

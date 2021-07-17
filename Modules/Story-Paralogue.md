@@ -1,6 +1,4 @@
-[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/StoryParalogue.py) use to create [Story](https://feheroes.fandom.com/wiki/Story_Maps) and [Paralogue](https://feheroes.fandom.com/wiki/Paralogues) map pages.
-
-[[_TOC_]]
+[A module](https://github.com/pival13/FehWikiBot/wiki/StoryParalogue.py) use to create [Story](https://feheroes.fandom.com/wiki/Story_Maps) and [Paralogue](https://feheroes.fandom.com/wiki/Paralogues) map pages.
 
 ## Functions
 

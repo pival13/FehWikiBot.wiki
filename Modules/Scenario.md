@@ -1,6 +1,4 @@
-[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/scenario.py) used to create element related to story.
-
-[[_TOC_]]
+[A module](https://github.com/pival13/FehWikiBot/wiki/scenario.py) used to create element related to story.
 
 ## Globals
 

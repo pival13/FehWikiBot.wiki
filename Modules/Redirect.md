@@ -1,6 +1,4 @@
-[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/redirect.py) whose goal is to create redirect from page on the Wiki.
-
-[[_TOC_]]
+[A module](https://github.com/pival13/FehWikiBot/wiki/redirect.py) whose goal is to create redirect from page on the Wiki.
 
 ## Globals
 

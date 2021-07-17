@@ -2,17 +2,15 @@ Before running any script, it is important to create some useful functions, whic
 
 Of course, some of those files still have a `main` part, however do not expect it to do some awesome work.
 
-[[_TOC_]]
-
 ## Useful files
-1. [util.py](/Modules/Util): Define several constants, globals variables and functions which are used by most (if not all) other files.
-2. [wikiUtil.py](/Modules/Wiki-util): Define several functions which will perform some request to the [Wiki's API](https://feheroes.fandom.com/wiki/Special:ApiSandbox).
-3. [mapUtil.py](/Modules/Map-util): Define several functions which generate wikicode used on most pages.
-4. [reward.py](/Modules/Reward): Define a single function, `parseReward` and several constants used for reward generation.
-5. [scenario.py](/Modules/Scenario): Define some functions for the scenario part of pages.
+1. [util.py](Modules/Util): Define several constants, globals variables and functions which are used by most (if not all) other files.
+2. [wikiUtil.py](Modules/Wiki-util): Define several functions which will perform some request to the [Wiki's API](https://feheroes.fandom.com/wiki/Special:ApiSandbox).
+3. [mapUtil.py](Modules/Map-util): Define several functions which generate wikicode used on most pages.
+4. [reward.py](Modules/Reward): Define a single function, `parseReward` and several constants used for reward generation.
+5. [scenario.py](Modules/Scenario): Define some functions for the scenario part of pages.
 
 ## DerivedMapSettings.py
-[DerivedMapSettings.py](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/DerivedMapSettings.py) is a file which simply holds two constants, and is only use by [DerivedMap.py](/Modules/derivedmap).
+[DerivedMapSettings.py](https://github.com/pival13/FehWikiBot/wiki/DerivedMapSettings.py) is a file which simply holds two constants, and is only use by [DerivedMap.py](Modules/derivedmap).
 
 ----
 
@@ -42,7 +40,7 @@ Same as [`DERIVED_SETTINGS`](#derived_settings), but `value.name` may differ.
 ----
 
 ## plistSplitter.py
-[plistSplitter.py](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/plistSplitter.py) is a file that only holds a main.
+[plistSplitter.py](https://github.com/pival13/FehWikiBot/wiki/plistSplitter.py) is a file that only holds a main.
 
 ----
 
@@ -57,7 +55,7 @@ For each `.plist` files passed as parameters, look for the associated `.png`, an
 ----
 
 ## wepMgSplitter.py
-[wepMgSplitter.py](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/wepMgSplitter.py) is a file that only holds a main.
+[wepMgSplitter.py](https://github.com/pival13/FehWikiBot/wiki/wepMgSplitter.py) is a file that only holds a main.
 
 ----
 

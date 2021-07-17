@@ -1,6 +1,4 @@
-[A module](https://gitlab.com/pival1302/FehWikiBot/-/blob/master/HO.py) use to create [Heroic Ordeals](https://feheroes.fandom.com/wiki/Heroic_Ordeals) pages.
-
-[[_TOC_]]
+[A module](https://github.com/pival13/FehWikiBot/wiki/HO.py) use to create [Heroic Ordeals](https://feheroes.fandom.com/wiki/Heroic_Ordeals) pages.
 
 ## Functions
 
@@ -36,4 +34,4 @@ python3 HO.py [mapId]...
 |-----------|---------|
 | heroId    | Integer |
 
-**Return:** [Person](/Reverse/Modules/RevUnit#) object
+**Return:** [Person](Reverse/Modules/RevUnit#) object
