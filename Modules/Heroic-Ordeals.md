@@ -1,4 +1,4 @@
-[A module](https://github.com/pival13/FehWikiBot/wiki/HO.py) use to create [Heroic Ordeals](https://feheroes.fandom.com/wiki/Heroic_Ordeals) pages.
+[A module](https://github.com/pival13/FehWikiBot/HO.py) use to create [Heroic Ordeals](https://feheroes.fandom.com/wiki/Heroic_Ordeals) pages.
 
 ## Functions
 

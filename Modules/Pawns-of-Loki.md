@@ -1,4 +1,4 @@
-[A module](https://github.com/pival13/FehWikiBot/wiki/PoL.py) use to create [Pawns of Loki](https://feheroes.fandom.com/wiki/Pawns_of_Loki) event pages.
+[A module](https://github.com/pival13/FehWikiBot/PoL.py) use to create [Pawns of Loki](https://feheroes.fandom.com/wiki/Pawns_of_Loki) event pages.
 
 ## Globals
 

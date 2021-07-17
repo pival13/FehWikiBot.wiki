@@ -1,4 +1,4 @@
-[A module](https://github.com/pival13/FehWikiBot/wiki/RD.py) use to create [Rival Domains](https://feheroes.fandom.com/wiki/Rival_Domains) pages.
+[A module](https://github.com/pival13/FehWikiBot/RD.py) use to create [Rival Domains](https://feheroes.fandom.com/wiki/Rival_Domains) pages.
 
 ## Functions
 

@@ -1,4 +1,4 @@
-[A module](https://github.com/pival13/FehWikiBot/wiki/EventMap.py) use to create [Event map](https://feheroes.fandom.com/wiki/Event_maps) pages.
+[A module](https://github.com/pival13/FehWikiBot/EventMap.py) use to create [Event map](https://feheroes.fandom.com/wiki/Event_maps) pages.
 
 ## Globals
 

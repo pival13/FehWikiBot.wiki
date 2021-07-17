@@ -1,4 +1,4 @@
-[A module](https://github.com/pival13/FehWikiBot/wiki/Mission.py) use to create quests objects, usable with [Module:Quests](https://feheroes.fandom.com/wiki/Module:Quest).
+[A module](https://github.com/pival13/FehWikiBot/Mission.py) use to create quests objects, usable with [Module:Quests](https://feheroes.fandom.com/wiki/Module:Quest).
 
 ## Functions
 

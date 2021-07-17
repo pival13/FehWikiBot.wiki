@@ -1,4 +1,4 @@
-[A module](https://github.com/pival13/FehWikiBot/wiki/HoF.py) use to create [Hall of Forms](https://feheroes.fandom.com/wiki/Hall_of_Forms) event pages.
+[A module](https://github.com/pival13/FehWikiBot/HoF.py) use to create [Hall of Forms](https://feheroes.fandom.com/wiki/Hall_of_Forms) event pages.
 
 ## Functions
 
