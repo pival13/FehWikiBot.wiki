@@ -88,6 +88,6 @@ python3 StoryParalogue.py [mapId | groupId]...
 
 ----
 
-[StageScenario]: /Reverse/Modules/RevMap#
-[SRPGMap]: /Reverse/Modules/RevMap#
-[SRPGMap.field]: /Reverse/Modules/RevMap#
+[StageScenario]: RevMap#
+[SRPGMap]: RevMap#
+[SRPGMap.field]: RevMap#

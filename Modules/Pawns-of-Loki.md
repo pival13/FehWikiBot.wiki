@@ -60,4 +60,4 @@ python3 PoL.py [update_tag]...
 
 ----
 
-[BoardGame]: /Reverse/Modules/RevPoL#
+[BoardGame]: RevPoL#

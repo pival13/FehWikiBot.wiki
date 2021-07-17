@@ -34,4 +34,4 @@ python3 HO.py [mapId]...
 |-----------|---------|
 | heroId    | Integer |
 
-**Return:** [Person](Reverse/Modules/RevUnit#) object
+**Return:** [Person](RevUnit#) object

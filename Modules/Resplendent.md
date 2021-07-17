@@ -54,4 +54,4 @@ python3 Resplendent.py [update_tag | unit_id | unit_full_name]...
 
 ----
 
-[SubscriptionCostume]: /Reverse/Modules/RevUnit#
+[SubscriptionCostume]: RevUnit#

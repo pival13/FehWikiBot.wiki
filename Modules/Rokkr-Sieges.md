@@ -64,4 +64,4 @@ python3 RS.py [update_tag]...
 
 ----
 
-[Shadows]: /Reverse/Modules/RevRS#
+[Shadows]: RevRS#

@@ -65,4 +65,4 @@ python3 RD.py [mapId]...
 
 ----
 
-[StageEvent]: /Reverse/Modules/RevMap#
+[StageEvent]: RevMap#

@@ -171,7 +171,7 @@ python3 DerivedMap.py [mapId | groupId]
 
 **Type:** List ([DerivedSettings](#DerivedSettings-object) object)
 
-[StageScenario]: /Reverse/Modules/RevMap#
+[StageScenario]: RevMap#
 [SequentialTrialStory]: https://github.com/HertzDevil/feh-assets-json/tree/book5/files/assets/Common/SRPG/SequentialTrialMainStory
 [DerivedMap]: https://github.com/HertzDevil/feh-assets-json/blob/book5/files/assets/Common/SRPG/SequentialTrialMainStory/00_first.json#L27
 [SquentialTrialBind.scenario.maps]: https://github.com/HertzDevil/feh-assets-json/blob/book5/files/assets/Common/SRPG/SequentialTrialBind/00_first.json#L19

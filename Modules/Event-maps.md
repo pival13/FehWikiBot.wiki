@@ -120,6 +120,6 @@ python3 EventMap.py myEvent.json | python3 EventMap.py V0331 V343
 
 **Return:** String
 
-[Person]: /Reverse/Modules/RevUnit#
-[Enemy]: /Reverse/Modules/RevUnit#
-[StageEvent]: /Reverse/Modules/RevMap#
+[Person]: RevUnit#
+[Enemy]: RevUnit#
+[StageEvent]: RevMap#

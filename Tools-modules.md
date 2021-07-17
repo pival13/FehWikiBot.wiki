@@ -3,14 +3,14 @@ Before running any script, it is important to create some useful functions, whic
 Of course, some of those files still have a `main` part, however do not expect it to do some awesome work.
 
 ## Useful files
-1. [util.py](Modules/Util): Define several constants, globals variables and functions which are used by most (if not all) other files.
-2. [wikiUtil.py](Modules/Wiki-util): Define several functions which will perform some request to the [Wiki's API](https://feheroes.fandom.com/wiki/Special:ApiSandbox).
-3. [mapUtil.py](Modules/Map-util): Define several functions which generate wikicode used on most pages.
-4. [reward.py](Modules/Reward): Define a single function, `parseReward` and several constants used for reward generation.
-5. [scenario.py](Modules/Scenario): Define some functions for the scenario part of pages.
+1. [util.py](Util): Define several constants, globals variables and functions which are used by most (if not all) other files.
+2. [wikiUtil.py](Wiki-util): Define several functions which will perform some request to the [Wiki's API](https://feheroes.fandom.com/wiki/Special:ApiSandbox).
+3. [mapUtil.py](Map-util): Define several functions which generate wikicode used on most pages.
+4. [reward.py](Reward): Define a single function, `parseReward` and several constants used for reward generation.
+5. [scenario.py](Scenario): Define some functions for the scenario part of pages.
 
 ## DerivedMapSettings.py
-[DerivedMapSettings.py](https://github.com/pival13/FehWikiBot/blob/master/DerivedMapSettings.py) is a file which simply holds two constants, and is only use by [DerivedMap.py](Modules/derivedmap).
+[DerivedMapSettings.py](https://github.com/pival13/FehWikiBot/blob/master/DerivedMapSettings.py) is a file which simply holds two constants, and is only use by [DerivedMap.py](derivedmap).
 
 ----
 

@@ -66,5 +66,5 @@ python3 redirect.py [time]
 
 ----
 
-[Skill]: /Reverse/Modules/#
-[Accessory]: /Reverse/Modules/#
+[Skill]: #
+[Accessory]: #

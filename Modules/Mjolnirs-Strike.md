@@ -65,4 +65,4 @@ python3 MSResult.py [MS_number]...
 
 ----
 
-[Mjolnir]: /Reverse/Modules/RevMS#
+[Mjolnir]: RevMS#

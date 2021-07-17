@@ -123,6 +123,6 @@ python3 HB.py [mapId]...
 
 **Return:** String
 
-[Person]: /Reverse/Modules/RevUnit#
-[StageEvent]: /Reverse/Modules/RevMap#
-[SRPGMap]: /Reverse/Modules/RevMap#
+[Person]: RevUnit#
+[StageEvent]: RevMap#
+[SRPGMap]: RevMap#

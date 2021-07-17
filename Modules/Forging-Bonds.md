@@ -93,4 +93,4 @@ python3 FB.py [tag_update]...
 
 ----
 
-[Portrait]: /Reverse/Modules/RevFB#
+[Portrait]: RevFB#

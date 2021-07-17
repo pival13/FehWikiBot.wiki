@@ -168,8 +168,8 @@ python3 mapUtil.py tag1 [tag2]
 
 ----
 
-[Availability]: /Reverse/Modules/Util#
-[Skill]: /Reverse/Modules/RevSkill#
-[SRPGMap]: /Reverse/Modules/RevMap#
-[SRPGMap.Field]: /Reverse/Modules/RevMap#
-[SRPGMap.Units]: /Reverse/Modules/RevMap#
+[Availability]: Util#
+[Skill]: RevSkill#
+[SRPGMap]: RevMap#
+[SRPGMap.Field]: RevMap#
+[SRPGMap.Units]: RevMap#

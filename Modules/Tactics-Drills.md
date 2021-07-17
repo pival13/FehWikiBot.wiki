@@ -73,6 +73,6 @@ python3 TD.py [mapId]...
 
 ----
 
-[StagePuzzle]: /Reverse/Modules/RevMap#
-[SRPGMap]: /Reverse/Modules/RevMap#
-[SRPGMap.field]: /Reverse/Modules/RevMap#
+[StagePuzzle]: RevMap#
+[SRPGMap]: RevMap#
+[SRPGMap.field]: RevMap#

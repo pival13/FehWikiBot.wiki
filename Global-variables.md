@@ -4,7 +4,7 @@ Global variables useful for a single file, such as [Forging Bonds](https://feher
 
 Moreover, globals described here may moved without prior noticed if it has been judged necessary.
 
-## [`util.py`](Modules/Util#Globals)
+## [`util.py`](Util#Globals)
 ### `USER`, `BOT`, `PASSWD`
 Three user defined strings which must hold respectively the username of the user who will perform the actions, the name of the bot which will be used and its password.
 ### `BINLZ_ASSETS_DIR_PATH`, `WEBP_ASSETS_DIR_PATH`, `JSON_ASSETS_DIR_PATH`, `APK_ASSETS_DIR_PATH`
@@ -30,27 +30,27 @@ An automatically defined object, holding sound object indexed by their tag.
 ### `BGMS`
 An automatically defined object, holding background music object indexed by map's tag.
 
-## [`mapUtil.py`](Modules/Map-Util#Globals)
+## [`mapUtil.py`](Map-Util#Globals)
 ### `WEAPONS`
 An automatically defined object, holding weapon object indexed by their tag.
 ### `REFINED`
 An automatically defined list of refined weapon's tag.
 
-## [`redirect.py`](Modules/Redirect#Globals)
+## [`redirect.py`](Redirect#Globals)
 ### `SKILL_DATA`
 An automatically defined list, holding all skill object.
 ### `ACCESSORY_DATA`
 An automatically defined object, holding all accessories object indexed by their sprite.
 
-## [`EventMap.py`](Modules/Event-Map#Globals)
+## [`EventMap.py`](Event-Map#Globals)
 ### `UNITS`
 An automatically defined object, holding all units object indexed by their english full name (name + title).
 
-## [`scenario.py`](Modules/Scenario#Globals)
+## [`scenario.py`](Scenario#Globals)
 ### `UNIT_IMAGE`
 An automatically defined object, holding all units object indexed by their face name.
 
-## [`reward.py`](Modules/Reward#Globals)
+## [`reward.py`](Reward#Globals)
 ### `ITEM_KIND`, `AA_ITEM`
 Two lists of strings, holding respectively regular items and [Arena Assault's items](https://feheroes.fandom.com/wiki/Arena_Assault#Items).
 ### `COLOR`
@@ -60,10 +60,10 @@ A list of string, holding blessing elements.
 ### `WEAPON`, `MOVE`
 Two lists of strings, holding respectively weapon and movment type.
 
-## [`PoL.py`](Modules/Pawns-of-Loki#Globals)
+## [`PoL.py`](Pawns-of-Loki#Globals)
 ### `WEAPON_CATEGORY`
 An object with a mask as key and a string as value, corresponding to weapon category.
 
-## [`HO.py`](Modules/Heroic-Ordeals#Globals)
+## [`HO.py`](Heroic-Ordeals#Globals)
 ### `SERIES_BGM`
 A list of lists of strings, representing the [background musics](https://feheroes.fandom.com/wiki/Background_Music) play on [Heroic Ordeals](https://feheroes.fandom.com/wiki/Heroic_Ordeals) maps, depending on the hero's origin.

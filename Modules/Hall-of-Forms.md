@@ -44,4 +44,4 @@ python3 HoF.py [update_tag]...
 
 ----
 
-[IdolTower]: /Reverse/Modules/RevHoF#
+[IdolTower]: RevHoF#

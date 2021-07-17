@@ -103,5 +103,5 @@ python3 Mission.py [start [end]]
 
 ----
 
-[Quest]: /Reverse/Modules/RevQuest#
-[Group quest]: /Reverse/Modules/RevQuest#
+[Quest]: RevQuest#
+[Group quest]: RevQuest#

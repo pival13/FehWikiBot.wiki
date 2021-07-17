@@ -95,5 +95,5 @@ python3 TT.py [mapId | tag_update]...
 
 ----
 
-[SequentialMap]: /Reverse/Modules/RevTT#
-[SRPGMap]: /Reverse/Modues/RevMap#
+[SequentialMap]: RevTT#
+[SRPGMap]: RevMap#

@@ -64,7 +64,7 @@ Indexed by the map tag (usually a letter and four digits).
 
 ### SOUNDS
 
-**Type:** Dict (String, [Sound](Reverse/Modules/RevSound#) object)
+**Type:** Dict (String, [Sound](RevSound#) object)
 
 A dictionnary holding every sounds used by the game (Background music, sound effect, voice lines).
 
@@ -247,7 +247,7 @@ Example:
 
 Return the list of background musics play for a given stage. `mapId` use to be a letter followed by four digits.
 
-The background musics are retrieve from json files which are not present on [`feh-assets-json`](https://github.com/HertzDevil/feh-assets-json/) by default. You have to add them yourself, using [`RevBGM`](Reverse/Modules/ResSound#) to create these files. More information [here](https://github.com/pival13/FehWikiBot/blob/master/README.md#json-objects).
+The background musics are retrieve from json files which are not present on [`feh-assets-json`](https://github.com/HertzDevil/feh-assets-json/) by default. You have to add them yourself, using [`RevBGM`](ResSound#) to create these files. More information [here](https://github.com/pival13/FehWikiBot/blob/master/README.md#json-objects).
 
 ----
 
@@ -336,7 +336,7 @@ Call the API to retrieve a CSRF token, which is necessary in order to perform PO
 ### otherLanguages()
 &emsp;**`otherLanguages()`**
 
-**Return:** Dict (String, [Language](Modules/Map-util#language-object) object)
+**Return:** Dict (String, [Language](Map-util#language-object) object)
 
 Return a dictionnary holding every string used by the game, except unit's lines and scenarios.
 
@@ -369,5 +369,5 @@ Setting this variable at `None` will force `FehBotLogin` to recreate a new sessi
 Some non-ascii letters with an ascii equivalent, used by [`cleanStr`](#cleanstr)).
 
 
-[BGM]: /Reverse/Modules/RevSound#
-[Sound]: /Reverse/Modules/RevSound#
+[BGM]: RevSound#
+[Sound]: RevSound#

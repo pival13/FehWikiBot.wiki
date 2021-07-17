@@ -76,6 +76,6 @@ python3 scenario.py mapId
 
 ----
 
-[Person]: /Reverse/Module/RevUnit#
-[Enemy]: /Reverse/Module/RevUnit#
-[Message]: /Reverse/Modules/RevData#
+[Person]: RevUnit#
+[Enemy]: RevUnit#
+[Message]: RevData#

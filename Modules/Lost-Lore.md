@@ -87,5 +87,5 @@ python3 LL.py [update_tag]...
 
 ----
 
-[Trip]: /Reverse/Modules/RevLL#
-[Trip.maps.strike]: /Reverse/Modules/RevLL#
+[Trip]: RevLL#
+[Trip.maps.strike]: RevLL#
