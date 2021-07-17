@@ -1,6 +1,6 @@
 This repository holds several python3 files used to create and update various page of the [Fire Emblem Heroes' Fandom Wiki](https://feheroes.gamepedia.com/Main_Page). Here will be describe the use of each files, describing each functions, global variables and their main's roles.
 
-If you want more information about the installation, read the [readme](https://github.com/pival13/FehWikiBot/README.md) instead.
+If you want more information about the installation, read the [readme](https://github.com/pival13/FehWikiBot/blob/master/README.md) instead.
 It will be assume you have all necessary dependencies on the next steps.
 
 ## Premise

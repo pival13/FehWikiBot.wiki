@@ -1,4 +1,4 @@
-[A module](https://github.com/pival13/FehWikiBot/map.py) which will solely call other modules in order to create or edit pages, or display informations on the terminal.
+[A module](https://github.com/pival13/FehWikiBot/blob/master/map.py) which will solely call other modules in order to create or edit pages, or display informations on the terminal.
 
 ## Functions
 

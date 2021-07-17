@@ -1,4 +1,4 @@
-[A module](https://github.com/pival13/FehWikiBot/LL.py) use to create [Lost Lore](https://feheroes.fandom.com/wiki/Lost_Lore) event pages.
+[A module](https://github.com/pival13/FehWikiBot/blob/master/LL.py) use to create [Lost Lore](https://feheroes.fandom.com/wiki/Lost_Lore) event pages.
 
 ## Functions
 

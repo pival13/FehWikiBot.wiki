@@ -1,4 +1,4 @@
-[A module](https://github.com/pival13/FehWikiBot/util.py) holding several functions and variables used on most of the other modules.
+[A module](https://github.com/pival13/FehWikiBot/blob/master/util.py) holding several functions and variables used on most of the other modules.
 
 ## Globals
 
@@ -247,7 +247,7 @@ Example:
 
 Return the list of background musics play for a given stage. `mapId` use to be a letter followed by four digits.
 
-The background musics are retrieve from json files which are not present on [`feh-assets-json`](https://github.com/HertzDevil/feh-assets-json/) by default. You have to add them yourself, using [`RevBGM`](Reverse/Modules/ResSound#) to create these files. More information [here](https://github.com/pival13/FehWikiBot/README.md#json-objects).
+The background musics are retrieve from json files which are not present on [`feh-assets-json`](https://github.com/HertzDevil/feh-assets-json/) by default. You have to add them yourself, using [`RevBGM`](Reverse/Modules/ResSound#) to create these files. More information [here](https://github.com/pival13/FehWikiBot/blob/master/README.md#json-objects).
 
 ----
 

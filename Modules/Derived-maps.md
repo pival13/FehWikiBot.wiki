@@ -1,4 +1,4 @@
-[A module](https://github.com/pival13/FehWikiBot/DerivedMap.py) use to create [Squad Assault](https://feheroes.fandom.com/wiki/Squad_Assault) and [Chain Challenge](https://feheroes.fandom.com/wiki/Chain_Challenge) pages.
+[A module](https://github.com/pival13/FehWikiBot/blob/master/DerivedMap.py) use to create [Squad Assault](https://feheroes.fandom.com/wiki/Squad_Assault) and [Chain Challenge](https://feheroes.fandom.com/wiki/Chain_Challenge) pages.
 
 ## Functions
 
@@ -147,7 +147,7 @@ python3 DerivedMap.py [mapId | groupId]
 
 ## DerivedMapSettings.py
 
-[A module](https://github.com/pival13/FehWikiBot/DerivedMapSettings.py) which simply holds globals used by `DerivedMap.py`.
+[A module](https://github.com/pival13/FehWikiBot/blob/master/DerivedMapSettings.py) which simply holds globals used by `DerivedMap.py`.
 
 ### DERIVED_SETTINGS
 

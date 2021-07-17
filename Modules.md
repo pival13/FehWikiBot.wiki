@@ -50,7 +50,7 @@ A script which add category on latest uploaded weapon sprites.
 
 ### plistSplitter.py
 
-[A script](https://github.com/pival13/FehWikiBot/plistSplitter.py) which read each `.plist` files passed as parameters, look for the associated `.png` file, and split this one according to the plist.
+[A script](https://github.com/pival13/FehWikiBot/blob/master/plistSplitter.py) which read each `.plist` files passed as parameters, look for the associated `.png` file, and split this one according to the plist.
 
 Save each files on the directory `../Cropped/`, and fail when it cannot save files.
 
@@ -60,7 +60,7 @@ python3 plistSplitter.py [plist [...]]
 
 ### wepMgSplitter.py
 
-[A script](https://github.com/pival13/FehWikiBot/wepMgSplitter.py) which split each images passed as parameter into two image (56x64 and 128x64+48+0) corresponding to the part of tome sprites.
+[A script](https://github.com/pival13/FehWikiBot/blob/master/wepMgSplitter.py) which split each images passed as parameter into two image (56x64 and 128x64+48+0) corresponding to the part of tome sprites.
 
 Save each files on the directory `../Cropped/`, and fail in case of error.
 

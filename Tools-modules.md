@@ -10,7 +10,7 @@ Of course, some of those files still have a `main` part, however do not expect i
 5. [scenario.py](Modules/Scenario): Define some functions for the scenario part of pages.
 
 ## DerivedMapSettings.py
-[DerivedMapSettings.py](https://github.com/pival13/FehWikiBot/DerivedMapSettings.py) is a file which simply holds two constants, and is only use by [DerivedMap.py](Modules/derivedmap).
+[DerivedMapSettings.py](https://github.com/pival13/FehWikiBot/blob/master/DerivedMapSettings.py) is a file which simply holds two constants, and is only use by [DerivedMap.py](Modules/derivedmap).
 
 ----
 
@@ -40,7 +40,7 @@ Same as [`DERIVED_SETTINGS`](#derived_settings), but `value.name` may differ.
 ----
 
 ## plistSplitter.py
-[plistSplitter.py](https://github.com/pival13/FehWikiBot/plistSplitter.py) is a file that only holds a main.
+[plistSplitter.py](https://github.com/pival13/FehWikiBot/blob/master/plistSplitter.py) is a file that only holds a main.
 
 ----
 
@@ -55,7 +55,7 @@ For each `.plist` files passed as parameters, look for the associated `.png`, an
 ----
 
 ## wepMgSplitter.py
-[wepMgSplitter.py](https://github.com/pival13/FehWikiBot/wepMgSplitter.py) is a file that only holds a main.
+[wepMgSplitter.py](https://github.com/pival13/FehWikiBot/blob/master/wepMgSplitter.py) is a file that only holds a main.
 
 ----
 

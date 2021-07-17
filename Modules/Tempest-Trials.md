@@ -1,4 +1,4 @@
-[A module](https://github.com/pival13/FehWikiBot/TT.py) use to create [Tempest Trials](https://feheroes.fandom.com/wiki/Tempest_Trials) event pages.
+[A module](https://github.com/pival13/FehWikiBot/blob/master/TT.py) use to create [Tempest Trials](https://feheroes.fandom.com/wiki/Tempest_Trials) event pages.
 
 ## Functions
 

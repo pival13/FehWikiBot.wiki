@@ -1,4 +1,4 @@
-[A module](https://github.com/pival13/FehWikiBot/redirect.py) whose goal is to update Hero pages to add informations about their resplendent variation.
+[A module](https://github.com/pival13/FehWikiBot/blob/master/redirect.py) whose goal is to update Hero pages to add informations about their resplendent variation.
 
 ## Functions
 

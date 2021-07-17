@@ -1,4 +1,4 @@
-[A module](https://github.com/pival13/FehWikiBot/TD.py) use to create [Tactics Drills](https://feheroes.fandom.com/wiki/Tactics_Drills) pages.
+[A module](https://github.com/pival13/FehWikiBot/blob/master/TD.py) use to create [Tactics Drills](https://feheroes.fandom.com/wiki/Tactics_Drills) pages.
 
 ## Functions
 

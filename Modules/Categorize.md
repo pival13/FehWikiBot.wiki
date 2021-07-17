@@ -1,4 +1,4 @@
-[A module](https://github.com/pival13/FehWikiBot/categorize.py) use to categorize some files or pages.
+[A module](https://github.com/pival13/FehWikiBot/blob/master/categorize.py) use to categorize some files or pages.
 
 ## \_\_main\_\_
 
